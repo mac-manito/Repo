@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 28/11/2026 às 15:00 · Brasília<br>358 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 45 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="PA" data-search="Caixa Tem apresenta erro e dificulta acesso de usuários no aplicativo DOL Brasil">
+<div class="source">DOL</div>
+<div class="meta">Brasil
+ · PA
+ · 28/11/2026 14:08</div>
+<h3>
+<a href="https://dol.com.br/noticias/brasil/969618/caixa-tem-apresenta-erro-e-dificulta-acesso-de-usuarios-no-aplicativo" target="_blank" rel="noopener noreferrer">Caixa Tem apresenta erro e dificulta acesso de usuários no aplicativo</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Hackers invadem plataforma de computação Cloud One, carro-chefe da Força Aérea dos EUA Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 28/11/2026 14:08</div>
+<h3>
+<a href="https://valor.globo.com/mundo/noticia/2026/11/28/hackers-invadem-plataforma-de-computao-cloud-one-carro-chefe-da-fora-area-dos-eua.ghtml" target="_blank" rel="noopener noreferrer">Hackers invadem plataforma de computação Cloud One, carro-chefe da Força Aérea dos EUA</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.portaldoholanda.com.br/articles/1013117" target="_blank" rel="noopener noreferrer">Portal do Holanda — Hackers invadem plataforma de computação Cloud One, carro-chefe da Força Aérea dos EUA</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Hackers breach key Air Force cloud computing platform CBS News EUA">
+<div class="source">CBS News</div>
+<div class="meta">EUA
+ · 28/11/2026 13:25</div>
+<h3>
+<a href="https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/" target="_blank" rel="noopener noreferrer">Hackers breach key Air Force cloud computing platform</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PR" data-search="Motorista de aplicativo embriagado provoca acidente e deixa três feridos no Pinheirinho, em Curitiba CGN Brasil">
+<div class="source">CGN</div>
+<div class="meta">Brasil
+ · PR
+ · 28/11/2026 12:19</div>
+<h3>
+<a href="https://cgn.inf.br/noticia/2245095/motorista-de-aplicativo-embriagado-provoca-acidente-e-deixa-tres-feridos-no-pinheirinho-em-curitiba" target="_blank" rel="noopener noreferrer">Motorista de aplicativo embriagado provoca acidente e deixa três feridos no Pinheirinho, em Curitiba</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AL" data-search="Motoristas por aplicativo de Maceió questionam taxas cobradas pela Uber e 99 Já é Notícia Brasil">
+<div class="source">Já é Notícia</div>
+<div class="meta">Brasil
+ · AL
+ · 28/11/2026 08:35</div>
+<h3>
+<a href="https://www.jaenoticia.com.br/noticias/2026/11/28/153853-motoristas-por-aplicativo-de-maceio-questionam-taxas-cobradas-pela-uber-e-99" target="_blank" rel="noopener noreferrer">Motoristas por aplicativo de Maceió questionam taxas cobradas pela Uber e 99</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 161 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 24/11/2026 07:45</div>
+<h3>
+<a href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks" target="_blank" rel="noopener noreferrer">Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst The Guardian Reino Unido">
+<div class="source">The Guardian</div>
+<div class="meta">Reino Unido
+ · 28/11/2026 04:00</div>
+<h3>
+<a href="https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai" target="_blank" rel="noopener noreferrer">Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai" target="_blank" rel="noopener noreferrer">The Guardian Australia — Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Anthropic CEO pushes back on Axios reporting on AI and free will Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 25/11/2026 16:28</div>
+<h3>
+<a href="https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios" target="_blank" rel="noopener noreferrer">Anthropic CEO pushes back on Axios reporting on AI and free will</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="AI-driven technique could help engineers design analog chips faster and with less expense MIT News — IA EUA">
+<div class="source">MIT News — IA</div>
+<div class="meta">EUA
+ · 23/11/2026 02:00</div>
+<h3>
+<a href="https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123" target="_blank" rel="noopener noreferrer">AI-driven technique could help engineers design analog chips faster and with less expense</a>
+</h3>
+<span class="badge">Fonte institucional</span>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="How Gemini is changing the game for Golden State&#39;s organization and fans. Google — IA EUA">
+<div class="source">Google — IA</div>
+<div class="meta">EUA
+ · 24/11/2026 13:00</div>
+<h3>
+<a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" target="_blank" rel="noopener noreferrer">How Gemini is changing the game for Golden State&#39;s organization and fans.</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Clay helps sales teams win with Codex and ChatGPT OpenAI EUA">
+<div class="source">OpenAI</div>
+<div class="meta">EUA
+ · 23/11/2026 21:00</div>
+<h3>
+<a href="https://openai.com/business/customer-stories/clay-plugins-openai" target="_blank" rel="noopener noreferrer">Clay helps sales teams win with Codex and ChatGPT</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="OpenAI and Cisco introduce Shirudo OpenAI EUA">
+<div class="source">OpenAI</div>
+<div class="meta">EUA
+ · 23/11/2026 18:20</div>
+<h3>
+<a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener noreferrer">OpenAI and Cisco introduce Shirudo</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 36 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="La ciencia al fin comienza a mirarnos: revista Science dedica un especial a la salud femenina La Tercera Chile">
+<div class="source">La Tercera</div>
+<div class="meta">Chile
+ · 28/11/2026 08:00</div>
+<h3>
+<a href="https://www.latercera.com/paula/noticia/la-ciencia-al-fin-comienza-a-mirarnos-revista-science-dedica-un-especial-a-la-salud-femenina/" target="_blank" rel="noopener noreferrer">La ciencia al fin comienza a mirarnos: revista Science dedica un especial a la salud femenina</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover signs of a hidden extinction crisis deep beneath the ocean ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 26/11/2026 22:55</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/11/261125045249.htm" target="_blank" rel="noopener noreferrer">Scientists discover signs of a hidden extinction crisis deep beneath the ocean</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="IBM quantum computer solves problem classical computers can’t in just 15 minutes ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 24/11/2026 01:46</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/11/261123231244.htm" target="_blank" rel="noopener noreferrer">IBM quantum computer solves problem classical computers can’t in just 15 minutes</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Genética clínica: el manual de instrucciones para predecir el riesgo de enfermedades y orientar el tratamiento elDiario.es Espanha">
+<div class="source">elDiario.es</div>
+<div class="meta">Espanha
+ · 24/11/2026 01:00</div>
+<h3>
+<a href="https://www.eldiario.es/edcreativo/diario-salud/genetica-clinica-manual-instrucciones-predecir-riesgo-enfermedades-orientar-tratamiento_1_13673043.html" target="_blank" rel="noopener noreferrer">Genética clínica: el manual de instrucciones para predecir el riesgo de enfermedades y orientar el tratamiento</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AM" data-search="Iquine doa 306 litros de tinta para megamural em homenagem a Chico Science Em Tempo Brasil">
+<div class="source">Em Tempo</div>
+<div class="meta">Brasil
+ · AM
+ · 28/11/2026 13:43</div>
+<h3>
+<a href="https://emtempo.com.br/613982/pais-e-mundo/iquine-doa-306-litros-de-tinta-para-megamural-em-homenagem-a-chico-science/" target="_blank" rel="noopener noreferrer">Iquine doa 306 litros de tinta para megamural em homenagem a Chico Science</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 34 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="AM" data-search="Especialista tributária explica o que é o hiato de conformidade e como ele afeta a alíquota da CBS Em Tempo Brasil">
+<div class="source">Em Tempo</div>
+<div class="meta">Brasil
+ · AM
+ · 28/11/2026 10:36</div>
+<h3>
+<a href="https://emtempo.com.br/613929/economia/hiato-de-conformidade-cbs-reforma-tributaria/" target="_blank" rel="noopener noreferrer">Especialista tributária explica o que é o hiato de conformidade e como ele afeta a alíquota da CBS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="“O primeiro cuidado é retirar o PIS e a Cofins do preço, sob pena de cobrar o tributo em dobro” Correio do Estado Brasil">
+<div class="source">Correio do Estado</div>
+<div class="meta">Brasil
+ · MS
+ · 28/11/2026 09:30</div>
+<h3>
+<a href="https://correiodoestado.com.br/economia/2026/11/28/o-primeiro-cuidado-e-retirar-o-pis-e-a-cofins-do-preco-sob-pena-de-cobrar-o-tributo-em-dobro.html" target="_blank" rel="noopener noreferrer">“O primeiro cuidado é retirar o PIS e a Cofins do preço, sob pena de cobrar o tributo em dobro”</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="ICMS: ES prorroga adesão à transação tributária até dezembro Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 27/11/2026 16:30</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81239/icms-es-prorroga-adesao-a-transacao-tributaria-ate-dezembro/" target="_blank" rel="noopener noreferrer">ICMS: ES prorroga adesão à transação tributária até dezembro</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Carf reconhece direito a créditos de PIS/Cofins sobre IPTU e condomínio Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 27/11/2026 14:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81236/carf-reconhece-direito-a-creditos-de-pis-cofins-sobre-iptu-e-condominio/" target="_blank" rel="noopener noreferrer">Carf reconhece direito a créditos de PIS/Cofins sobre IPTU e condomínio</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="SC" data-search="Tributos: Fiesc obtém avanço no TJSC em ação sobre créditos tributários de produtos intermediários Caçador Online Brasil">
+<div class="source">Caçador Online</div>
+<div class="meta">Brasil
+ · SC
+ · 26/11/2026 09:29</div>
+<h3>
+<a href="https://www.cacador.net/noticias/geral/2026/11/26/tributos-fiesc-obtem-avanco-no-tjsc-em-acao-sobre-creditos-tributarios-de-produtos-intermediarios-66537" target="_blank" rel="noopener noreferrer">Tributos: Fiesc obtém avanço no TJSC em ação sobre créditos tributários de produtos intermediários</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Reforma Tributária e escala 5X2 estão entre os novos desafios para os condomínios A Tarde Brasil">
+<div class="source">A Tarde</div>
+<div class="meta">Brasil
+ · BA
+ · 28/11/2026 11:25</div>
+<h3>
+<a href="https://atarde.com.br/imobiliario/reforma-tributaria-e-escala-5x2-estao-entre-os-novos-desafios-para-os-condominios-1410961" target="_blank" rel="noopener noreferrer">Reforma Tributária e escala 5X2 estão entre os novos desafios para os condomínios</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MG" data-search="R$ 1 milhão: maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro Defato Online Brasil">
+<div class="source">Defato Online</div>
+<div class="meta">Brasil
+ · MG
+ · 28/11/2026 11:00</div>
+<h3>
+<a href="https://defatoonline.com.br/r-1-milhao-maior-premio-da-nota-fiscal-mineira-sera-sorteado-em-14-de-dezembro/" target="_blank" rel="noopener noreferrer">R$ 1 milhão: maior prêmio da Nota Fiscal Mineira será sorteado em 14 de dezembro</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="SE" data-search="Reforma Tributária: entenda regras que passam a valer a partir de 2027 Cinform Brasil">
+<div class="source">Cinform</div>
+<div class="meta">Brasil
+ · SE
+ · 28/11/2026 10:39</div>
+<h3>
+<a href="https://cinformonline.com.br/reforma-tributaria-entenda-regras-que-passam-a-valer-a-partir-de-2027/" target="_blank" rel="noopener noreferrer">Reforma Tributária: entenda regras que passam a valer a partir de 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 44 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="DF" data-search="STF marca julgamento de súmula contra ‘pautas-bomba’ para 11/12 Jornal de Brasília Brasil">
+<div class="source">Jornal de Brasília</div>
+<div class="meta">Brasil
+ · DF
+ · 28/11/2026 12:36</div>
+<h3>
+<a href="https://jornaldebrasilia.com.br/noticias/politica-e-poder/stf-marca-julgamento-de-sumula-contra-pautas-bomba-para-11-12/" target="_blank" rel="noopener noreferrer">STF marca julgamento de súmula contra ‘pautas-bomba’ para 11/12</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+<details>
+<summary>Também publicado por 2 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://cgn.inf.br/noticia/2245103/stf-marca-julgamento-de-sumula-contra-pautas-bomba-para-11-12" target="_blank" rel="noopener noreferrer">CGN — STF marca julgamento de súmula contra ‘pautas-bomba’ para 11/12</a>
+</li>
+<li>
+<a href="https://www.portaldoholanda.com.br/articles/1013101" target="_blank" rel="noopener noreferrer">Portal do Holanda — STF marca julgamento de súmula contra &#39;pautas-bomba&#39; para 11/12</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="STF marca para 11 de dezembro análise de súmula para barrar &#39;pautas-bomba&#39; Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 27/11/2026 18:17</div>
+<h3>
+<a href="https://valor.globo.com/politica/noticia/2026/11/27/stf-marca-para-11-de-dezembro-anlise-de-smula-para-barrar-pautas-bomba.ghtml" target="_blank" rel="noopener noreferrer">STF marca para 11 de dezembro análise de súmula para barrar &#39;pautas-bomba&#39;</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+<details>
+<summary>Também publicado por 6 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.enfoquems.com.br/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba/" target="_blank" rel="noopener noreferrer">Enfoque MS — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+<li>
+<a href="https://cgn.inf.br/noticia/2245122/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba" target="_blank" rel="noopener noreferrer">CGN — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+<li>
+<a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba" target="_blank" rel="noopener noreferrer">Agência Brasil — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+<li>
+<a href="https://www.douradosnews.com.br/noticias/brasil/2026/11/28/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba.html" target="_blank" rel="noopener noreferrer">Dourados News — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+<li>
+<a href="https://www.folhadoamapa.com/noticia/110411/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba" target="_blank" rel="noopener noreferrer">Folha do Amapá — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+<li>
+<a href="https://blogdoelvis.com.br/noticia/65953/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba" target="_blank" rel="noopener noreferrer">Blog do Elvis — STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="STF marca análise de súmula sobre pautas-bomba para 11 de dezembro Metro1 Brasil">
+<div class="source">Metro1</div>
+<div class="meta">Brasil
+ · BA
+ · 28/11/2026 14:01</div>
+<h3>
+<a href="https://www.metro1.com.br/noticias/justica/192117,stf-marca-analise-de-sumula-sobre-pautas-bomba-para-11-de-dezembro" target="_blank" rel="noopener noreferrer">STF marca análise de súmula sobre pautas-bomba para 11 de dezembro</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PR" data-search="Prefeitura prorroga até 2028 contrato de R$ 4,53 milhões por ano com agência de viagens Plural Curitiba Brasil">
+<div class="source">Plural Curitiba</div>
+<div class="meta">Brasil
+ · PR
+ · 28/11/2026 13:57</div>
+<h3>
+<a href="https://www.plural.jor.br/curitiba/dom-agencia-viagens-condor-contrato-prorrogado-2028-curitiba-2026/" target="_blank" rel="noopener noreferrer">Prefeitura prorroga até 2028 contrato de R$ 4,53 milhões por ano com agência de viagens</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="SE" data-search="STF marca para 11/12 julgamento de súmula contra ‘pautas-bomba’ AjuNews Brasil">
+<div class="source">AjuNews</div>
+<div class="meta">Brasil
+ · SE
+ · 28/11/2026 12:47</div>
+<h3>
+<a href="https://ajunews.com.br/stf-marca-para-11-12-julgamento-de-sumula-contra-pautas-bomba/" target="_blank" rel="noopener noreferrer">STF marca para 11/12 julgamento de súmula contra ‘pautas-bomba’</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
