@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 04/12/2026 às 15:48 · Brasília<br>380 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 62 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="CEO da Nvidia admite que chips da empresa são contrabandeados Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 03/12/2026 17:28</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/ceo-da-nvidia-admite-que-chips-da-empresa-sao-contrabandeados/" target="_blank" rel="noopener noreferrer">CEO da Nvidia admite que chips da empresa são contrabandeados</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Software da era dos CDs está causando problemas no Windows 11 Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 03/12/2026 13:54</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/software-da-era-dos-cds-esta-causando-problemas-no-windows-11/" target="_blank" rel="noopener noreferrer">Software da era dos CDs está causando problemas no Windows 11</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Bit-Rauschen, der Prozessor-Podcast: So greifen Experten Chip-Hardware an c&#39;t Alemanha">
+<div class="source">c&#39;t</div>
+<div class="meta">Alemanha
+ · 02/12/2026 02:01</div>
+<h3>
+<a href="https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-greifen-Experten-Chip-Hardware-an-11512537.html" target="_blank" rel="noopener noreferrer">Bit-Rauschen, der Prozessor-Podcast: So greifen Experten Chip-Hardware an</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 04/12/2026 09:00</div>
+<h3>
+<a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/" target="_blank" rel="noopener noreferrer">Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny PBS EUA">
+<div class="source">PBS</div>
+<div class="meta">EUA
+ · 04/12/2026 13:35</div>
+<h3>
+<a href="https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny" target="_blank" rel="noopener noreferrer">WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 215 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots OpenAI EUA">
+<div class="source">OpenAI</div>
+<div class="meta">EUA
+ · 01/12/2026 22:05</div>
+<h3>
+<a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener noreferrer">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="DeepSeek e Moonshot avançam na corrida por IA para robôs Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 04/12/2026 11:22</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/deepseek-e-moonshot-avancam-na-corrida-por-ia-para-robos.shtml" target="_blank" rel="noopener noreferrer">DeepSeek e Moonshot avançam na corrida por IA para robôs</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Relatório sobre receita da OpenAI reacende temores em relação à inteligência artificial Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 04/12/2026 08:12</div>
+<h3>
+<a href="https://valor.globo.com/empresas/noticia/2026/12/04/relatrio-sobre-receita-da-openai-reacende-temores-em-relao-inteligncia-artificial.ghtml" target="_blank" rel="noopener noreferrer">Relatório sobre receita da OpenAI reacende temores em relação à inteligência artificial</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Muse: o que é e como funciona o agente de IA da Meta Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 04/12/2026 14:53</div>
+<h3>
+<a href="https://valor.globo.com/inovacao/noticia/2026/12/04/muse-o-que-e-e-como-funciona-o-agente-de-ia-da-meta.ghtml" target="_blank" rel="noopener noreferrer">Muse: o que é e como funciona o agente de IA da Meta</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="How we feel about Anthropic’s Chris Liddell spruiking AI to our school kids Newsroom (Nova Zelândia) Nova Zelândia">
+<div class="source">Newsroom (Nova Zelândia)</div>
+<div class="meta">Nova Zelândia
+ · 03/12/2026 21:00</div>
+<h3>
+<a href="https://newsroom.co.nz/2026/12/04/how-we-feel-about-anthropics-chris-liddell-spruiking-ai-to-our-schoolkids/" target="_blank" rel="noopener noreferrer">How we feel about Anthropic’s Chris Liddell spruiking AI to our school kids</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Could AI be used to predict pregnancy complications? MIT News — IA EUA">
+<div class="source">MIT News — IA</div>
+<div class="meta">EUA
+ · 03/12/2026 19:00</div>
+<h3>
+<a href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203" target="_blank" rel="noopener noreferrer">Could AI be used to predict pregnancy complications?</a>
+</h3>
+<span class="badge">Fonte institucional</span>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Seeing the future with enterprise AI MIT News — IA EUA">
+<div class="source">MIT News — IA</div>
+<div class="meta">EUA
+ · 03/12/2026 18:35</div>
+<h3>
+<a href="https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203" target="_blank" rel="noopener noreferrer">Seeing the future with enterprise AI</a>
+</h3>
+<span class="badge">Fonte institucional</span>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 42 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Galileo may have built a remarkable telescope that history forgot ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 02/12/2026 22:50</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/11/261129061051.htm" target="_blank" rel="noopener noreferrer">Galileo may have built a remarkable telescope that history forgot</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover a hidden bone-building switch that could fight osteoporosis ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 04/12/2026 04:36</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261202040430.htm" target="_blank" rel="noopener noreferrer">Scientists discover a hidden bone-building switch that could fight osteoporosis</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Com nome inspirado em Tolkien, cientistas anunciam novo dinossauro &#39;dragão&#39; de 77 milhões de anos Extra Brasil">
+<div class="source">Extra</div>
+<div class="meta">Brasil
+ · RJ
+ · 04/12/2026 15:20</div>
+<h3>
+<a href="https://extra.globo.com/blogs/page-not-found/post/2026/12/com-nome-inspirado-em-tolkien-cientistas-anunciam-novo-dinossauro-dragao-de-77-milhoes-de-anos.ghtml" target="_blank" rel="noopener noreferrer">Com nome inspirado em Tolkien, cientistas anunciam novo dinossauro &#39;dragão&#39; de 77 milhões de anos</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="‘Nexo’ lança cobertura especial sobre cientista Carlos Nobre Nexo Jornal Brasil">
+<div class="source">Nexo Jornal</div>
+<div class="meta">Brasil
+ · 03/12/2026 20:59</div>
+<h3>
+<a href="https://www.nexojornal.com.br/expresso/2026/12/03/nexo-clima-cientista-carlos-nobre-legado-homenagem" target="_blank" rel="noopener noreferrer">‘Nexo’ lança cobertura especial sobre cientista Carlos Nobre</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Data scientist wants governments to take more of a lead after AI warning Channel 4 Reino Unido">
+<div class="source">Channel 4</div>
+<div class="meta">Reino Unido
+ · 03/12/2026 16:55</div>
+<h3>
+<a href="https://www.channel4.com/news/data-scientist-wants-governments-to-take-more-of-a-lead-after-ai-warning" target="_blank" rel="noopener noreferrer">Data scientist wants governments to take more of a lead after AI warning</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 42 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Reforma Tributária: quem pode entrar no Programa de Conformidade Tributária Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 04/12/2026 14:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/" target="_blank" rel="noopener noreferrer">Reforma Tributária: quem pode entrar no Programa de Conformidade Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Senado vota alíquota da CBS; transporte prevê alta de até 36% nos tributos CNN Brasil Brasil">
+<div class="source">CNN Brasil</div>
+<div class="meta">Brasil
+ · 04/12/2026 13:49</div>
+<h3>
+<a href="https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/" target="_blank" rel="noopener noreferrer">Senado vota alíquota da CBS; transporte prevê alta de até 36% nos tributos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Cooperativas têm novo prazo para optar pelo regime de IBS e CBS Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 04/12/2026 11:30</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/" target="_blank" rel="noopener noreferrer">Cooperativas têm novo prazo para optar pelo regime de IBS e CBS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MT" data-search="CBS no agro: decreto exige nota fiscal para adiantamentos na venda de safra Leiagora Brasil">
+<div class="source">Leiagora</div>
+<div class="meta">Brasil
+ · MT
+ · 04/12/2026 12:36</div>
+<h3>
+<a href="https://leiagora.com.br/cbs-no-agro-decreto-exige-nota-fiscal-para-adiantamentos-na-venda-de-safra/" target="_blank" rel="noopener noreferrer">CBS no agro: decreto exige nota fiscal para adiantamentos na venda de safra</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Na reta final para a reforma tributária, o ponto cego das empresas está nos contratos Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 04/12/2026 15:18</div>
+<h3>
+<a href="https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/04/na-reta-final-para-a-reforma-tributaria-o-ponto-cego-das-empresas-esta-nos-contratos-1.ghtml" target="_blank" rel="noopener noreferrer">Na reta final para a reforma tributária, o ponto cego das empresas está nos contratos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Ajufe diz que Justiça está pronta para decidir sobre reforma tributária a partir de janeiro Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 04/12/2026 15:01</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ajufe-diz-que-justica-esta-pronta-para-decidir-sobre-reforma-tributaria-a-partir-de-janeiro.shtml" target="_blank" rel="noopener noreferrer">Ajufe diz que Justiça está pronta para decidir sobre reforma tributária a partir de janeiro</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Diario del gobierno de Abelardo: la tributaria pasa a plenarias La Silla Vacía Colômbia">
+<div class="source">La Silla Vacía</div>
+<div class="meta">Colômbia
+ · 04/12/2026 15:00</div>
+<h3>
+<a href="https://www.lasillavacia.com/en-vivo/diario-del-gobierno-de-abelardo-la-tributaria-pasa-a-plenarias/" target="_blank" rel="noopener noreferrer">Diario del gobierno de Abelardo: la tributaria pasa a plenarias</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="ES" data-search="Reforma tributária amplia pressão por organização fiscal nas empresas Aqui Notícias Brasil">
+<div class="source">Aqui Notícias</div>
+<div class="meta">Brasil
+ · ES
+ · 04/12/2026 14:59</div>
+<h3>
+<a href="https://aquinoticias.com/2026/12/reforma-tributaria-amplia-pressao-por-organizacao-fiscal-nas-empresas/" target="_blank" rel="noopener noreferrer">Reforma tributária amplia pressão por organização fiscal nas empresas</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 42 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="DF" data-search="PMDF assina contrato de R$ 248 mil para a aquisição de equinos Jornal de Brasília Brasil">
+<div class="source">Jornal de Brasília</div>
+<div class="meta">Brasil
+ · DF
+ · 04/12/2026 13:18</div>
+<h3>
+<a href="https://jornaldebrasilia.com.br/brasilia/pmdf-assina-contrato-de-r-248-mil-para-a-aquisicao-de-equinos/" target="_blank" rel="noopener noreferrer">PMDF assina contrato de R$ 248 mil para a aquisição de equinos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PB" data-search="PF deflagra operação para apurar fraudes em licitações em Esperança Jornal da Paraíba Brasil">
+<div class="source">Jornal da Paraíba</div>
+<div class="meta">Brasil
+ · PB
+ · 03/12/2026 05:32</div>
+<h3>
+<a href="https://jornaldaparaiba.com.br/politica/pleno-poder/pf-deflagra-operacao-para-apura-fraudes-em-licitacoes-em-esperanca" target="_blank" rel="noopener noreferrer">PF deflagra operação para apurar fraudes em licitações em Esperança</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Real Madrid renova contrato de Valverde e garante permanência do capitão até 2031 A Crítica MS Brasil">
+<div class="source">A Crítica MS</div>
+<div class="meta">Brasil
+ · MS
+ · 04/12/2026 14:50</div>
+<h3>
+<a href="https://acritica.net/esportes/real-madrid-renova-contrato-de-valverde-e-garante-permanencia-do-capitao-ate-2031/" target="_blank" rel="noopener noreferrer">Real Madrid renova contrato de Valverde e garante permanência do capitão até 2031</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="SC" data-search="Fim do contrato de gaveta? Projeto quer dispensar escritura em imóveis de até R$ 97 mil NSC Total Brasil">
+<div class="source">NSC Total</div>
+<div class="meta">Brasil
+ · SC
+ · 04/12/2026 14:43</div>
+<h3>
+<a href="https://www.nsctotal.com.br/justica/fim-do-contrato-de-gaveta-projeto-quer-dispensar-escritura-em-imoveis-de-ate-r-97-mil" target="_blank" rel="noopener noreferrer">Fim do contrato de gaveta? Projeto quer dispensar escritura em imóveis de até R$ 97 mil</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="TO" data-search="Tocantins registra 2,1 mil contratos e R$ 60,1 milhões em financiamentos do Reforma Casa Brasil Jornal Opção Tocantins Brasil">
+<div class="source">Jornal Opção Tocantins</div>
+<div class="meta">Brasil
+ · TO
+ · 04/12/2026 14:42</div>
+<h3>
+<a href="https://tocantins.jornalopcao.com.br/noticias/tocantins-registra-21-mil-contratos-e-r-601-milhoes-em-financiamentos-do-reforma-casa-brasil-605935/" target="_blank" rel="noopener noreferrer">Tocantins registra 2,1 mil contratos e R$ 60,1 milhões em financiamentos do Reforma Casa Brasil</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
