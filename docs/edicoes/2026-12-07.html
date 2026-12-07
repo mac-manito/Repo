@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 07/12/2026 às 20:39 · Brasília<br>368 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 48 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Driver open source promete liberar o potencial das GPUs Nvidia no Windows Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 07/12/2026 16:08</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/" target="_blank" rel="noopener noreferrer">Driver open source promete liberar o potencial das GPUs Nvidia no Windows</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="O que é Dolby Atmos? Entenda como aproveitar a tecnologia de imersão em áudio Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 07/12/2026 15:49</div>
+<h3>
+<a href="https://tecnoblog.net/responde/o-que-e-o-dolby-atmos-como-ouvir-alem-do-cinema/" target="_blank" rel="noopener noreferrer">O que é Dolby Atmos? Entenda como aproveitar a tecnologia de imersão em áudio</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Yo, o aplicativo de mandar “yo” que valeria US$ 1 bilhão, está de volta Manual do Usuário Brasil">
+<div class="source">Manual do Usuário</div>
+<div class="meta">Brasil
+ · 07/12/2026 11:14</div>
+<h3>
+<a href="https://manualdousuario.net/yo-aplicativo-retorno/" target="_blank" rel="noopener noreferrer">Yo, o aplicativo de mandar “yo” que valeria US$ 1 bilhão, está de volta</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Setor de tecnologia derruba Nasdaq, com perdas expressivas de Nvidia e Tesla Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 07/12/2026 18:21</div>
+<h3>
+<a href="https://valor.globo.com/financas/noticia/2026/12/07/setor-de-tecnologia-derruba-nasdaq-com-perdas-expressivas-de-nvidia-e-tesla.ghtml" target="_blank" rel="noopener noreferrer">Setor de tecnologia derruba Nasdaq, com perdas expressivas de Nvidia e Tesla</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="ARX CYBER explica como medir a eficácia da cibersegurança O Globo Brasil">
+<div class="source">O Globo</div>
+<div class="meta">Brasil
+ · 07/12/2026 13:59</div>
+<h3>
+<a href="https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/07/arx-cyber-explica-como-medir-a-eficacia-da-ciberseguranca-1.ghtml" target="_blank" rel="noopener noreferrer">ARX CYBER explica como medir a eficácia da cibersegurança</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://valor.globo.com/patrocinado/dino/noticia/2026/12/07/arx-cyber-explica-como-medir-a-eficacia-da-ciberseguranca-1.ghtml" target="_blank" rel="noopener noreferrer">Valor Econômico — ARX CYBER explica como medir a eficácia da cibersegurança</a>
+</li>
+</ul>
+</details>
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 179 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI EUA">
+<div class="source">OpenAI</div>
+<div class="meta">EUA
+ · 05/12/2026 06:00</div>
+<h3>
+<a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener noreferrer">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots OpenAI EUA">
+<div class="source">OpenAI</div>
+<div class="meta">EUA
+ · 01/12/2026 22:05</div>
+<h3>
+<a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener noreferrer">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a>
+</h3>
+<span class="badge">Fonte: empresa</span>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="CEO da Anthropic diz que EUA podem frear avanços em IA se China fizer o mesmo Tribuna de Petrópolis Brasil">
+<div class="source">Tribuna de Petrópolis</div>
+<div class="meta">Brasil
+ · RJ
+ · 07/12/2026 19:45</div>
+<h3>
+<a href="https://tribunadepetropolis.com.br/noticias/ceo-da-anthropic-diz-que-eua-podem-frear-avancos-em-ia-se-china-fizer-o-mesmo/" target="_blank" rel="noopener noreferrer">CEO da Anthropic diz que EUA podem frear avanços em IA se China fizer o mesmo</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 2 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.portaldoholanda.com.br/articles/1015322" target="_blank" rel="noopener noreferrer">Portal do Holanda — CEO da Anthropic diz que EUA podem frear avanços em IA se China fizer o mesmo</a>
+</li>
+<li>
+<a href="https://www.dgabc.com.br/Noticia/4372961/ceo-da-anthropic-diz-que-eua-podem-frear-avancos-em-ia-se-china-fizer-o-mesmo" target="_blank" rel="noopener noreferrer">Diário do Grande ABC — CEO da Anthropic diz que EUA podem frear avanços em IA se China fizer o mesmo</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Nvidia, OpenAI e Microsoft formarão consórcio para tornar agentes de IA interoperáveis Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 07/12/2026 19:30</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.shtml" target="_blank" rel="noopener noreferrer">Nvidia, OpenAI e Microsoft formarão consórcio para tornar agentes de IA interoperáveis</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.portaldoholanda.com.br/articles/1015235" target="_blank" rel="noopener noreferrer">Portal do Holanda — Nvidia, OpenAI e Microsoft formarão consórcio para tornar agentes de IA interoperáveis</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Intelligence artificielle : pourquoi les services secrets américains auraient demandé à Google, OpenAI et Anthropic de suspendre leurs recherches sur le chiffrement CNews França">
+<div class="source">CNews</div>
+<div class="meta">França
+ · 07/12/2026 18:52</div>
+<h3>
+<a href="https://www.cnews.fr/monde/2026-12-07/intelligence-artificielle-pourquoi-les-services-secrets-americains-auraient" target="_blank" rel="noopener noreferrer">Intelligence artificielle : pourquoi les services secrets américains auraient demandé à Google, OpenAI et Anthropic de suspendre leurs recherches sur le chiffrement</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Nvidia, Microsoft e OpenAI criam consórcio para que agentes de IA troquem dados entre si Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 07/12/2026 16:25</div>
+<h3>
+<a href="https://valor.globo.com/inovacao/noticia/2026/12/07/nvidia-microsoft-e-openai-criam-consorcio-para-que-agentes-de-ia-troquem-dados-entre-si.ghtml" target="_blank" rel="noopener noreferrer">Nvidia, Microsoft e OpenAI criam consórcio para que agentes de IA troquem dados entre si</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="CE" data-search="Pausa na inteligência artificial só deve ocorrer se China participar, afirma CEO da Anthropic Sobral Online Brasil">
+<div class="source">Sobral Online</div>
+<div class="meta">Brasil
+ · CE
+ · 07/12/2026 12:35</div>
+<h3>
+<a href="https://sobralonline.com.br/inteligencia-ceo-anthropic-pausa-ia-china/" target="_blank" rel="noopener noreferrer">Pausa na inteligência artificial só deve ocorrer se China participar, afirma CEO da Anthropic</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 62 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy Wired EUA">
+<div class="source">Wired</div>
+<div class="meta">EUA
+ · 07/12/2026 18:50</div>
+<h3>
+<a href="https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/" target="_blank" rel="noopener noreferrer">NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Tiny flaws in a strange metal unlock a century-old quantum mystery ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 06/12/2026 19:57</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261201200727.htm" target="_blank" rel="noopener noreferrer">Tiny flaws in a strange metal unlock a century-old quantum mystery</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Galileo may have built a remarkable telescope that history forgot ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 02/12/2026 22:50</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/11/261129061051.htm" target="_blank" rel="noopener noreferrer">Galileo may have built a remarkable telescope that history forgot</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman La Nación (Argentina) Argentina">
+<div class="source">La Nación (Argentina)</div>
+<div class="meta">Argentina
+ · 07/12/2026 20:24</div>
+<h3>
+<a href="https://www.lanacion.com.ar/ciencia/la-nasa-revelo-las-primeras-imagenes-tomadas-por-el-telescopio-nancy-grace-roman-nid07122026/" target="_blank" rel="noopener noreferrer">La NASA reveló asombrosas imágenes tomadas por el telescopio Nancy Grace Roman</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Meus desejos de Ano Novo para a ciência brasileira Nexo Jornal Brasil">
+<div class="source">Nexo Jornal</div>
+<div class="meta">Brasil
+ · 07/12/2026 19:52</div>
+<h3>
+<a href="https://www.nexojornal.com.br/colunistas/2026/12/07/ciencia-no-brasil-incentivo-pesquisa-academica-cnpq-governo-lula" target="_blank" rel="noopener noreferrer">Meus desejos de Ano Novo para a ciência brasileira</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 43 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="NF-e terá 14 novos eventos para IBS e CBS em 2027 Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 07/12/2026 17:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/" target="_blank" rel="noopener noreferrer">NF-e terá 14 novos eventos para IBS e CBS em 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Reforma tributária: prazos importantes do IBS e CBS para empresas Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 07/12/2026 15:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/" target="_blank" rel="noopener noreferrer">Reforma tributária: prazos importantes do IBS e CBS para empresas</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Governo Lula propõe IOF sobre LCI e LCA, eleva tributos de bancos e prevê ajuste fiscal de R$ 645,9 bilhões até 2030 Jornal Grande Bahia Brasil">
+<div class="source">Jornal Grande Bahia</div>
+<div class="meta">Brasil
+ · BA
+ · 07/12/2026 19:43</div>
+<h3>
+<a href="https://jornalgrandebahia.com.br/2026/12/governo-lula-propoe-iof-sobre-lci-e-lca-eleva-tributos-de-bancos-e-preve-ajuste-fiscal-de-r-6459-bilhoes-ate-2030/" target="_blank" rel="noopener noreferrer">Governo Lula propõe IOF sobre LCI e LCA, eleva tributos de bancos e prevê ajuste fiscal de R$ 645,9 bilhões até 2030</a>
+</h3>
+
+<span class="badge">Proposta / discussão</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Mudança em tributação de títulos isentos deveria ser precedida de debate, diz Anbima Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 07/12/2026 18:30</div>
+<h3>
+<a href="https://valor.globo.com/financas/noticia/2026/12/07/mudana-em-tributao-de-ttulos-isentos-deveria-ser-precedida-de-debate-diz-anbima.ghtml" target="_blank" rel="noopener noreferrer">Mudança em tributação de títulos isentos deveria ser precedida de debate, diz Anbima</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="ES" data-search="Condomínios passam a emitir nota fiscal em 2027 ES Brasil Brasil">
+<div class="source">ES Brasil</div>
+<div class="meta">Brasil
+ · ES
+ · 07/12/2026 18:16</div>
+<h3>
+<a href="https://esbrasil.com.br/nota-fiscal-condominios-2027/" target="_blank" rel="noopener noreferrer">Condomínios passam a emitir nota fiscal em 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RO" data-search="Procurador-geral do MPC-PE ministra curso sobre Reforma Tributária para equipes da Sefin-RO em Porto Velho Extra de Rondônia Brasil">
+<div class="source">Extra de Rondônia</div>
+<div class="meta">Brasil
+ · RO
+ · 07/12/2026 17:34</div>
+<h3>
+<a href="https://extraderondonia.com.br/2026/12/07/procurador-geral-do-mpc-pe-ministra-curso-sobre-reforma-tributaria-para-equipes-da-sefin-ro-em-porto-velho/" target="_blank" rel="noopener noreferrer">Procurador-geral do MPC-PE ministra curso sobre Reforma Tributária para equipes da Sefin-RO em Porto Velho</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RS" data-search="Pacote fiscal prevê aperto em limite de gastos e tributos a bancos Sul21 Brasil">
+<div class="source">Sul21</div>
+<div class="meta">Brasil
+ · RS
+ · 07/12/2026 17:23</div>
+<h3>
+<a href="https://sul21.com.br/noticias/economia/2026/12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/" target="_blank" rel="noopener noreferrer">Pacote fiscal prevê aperto em limite de gastos e tributos a bancos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+<details>
+<summary>Também publicado por 4 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://oestadoonline.com.br/economia/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/" target="_blank" rel="noopener noreferrer">O Estado Online — Pacote fiscal prevê aperto em limite de gastos e tributos a bancos</a>
+</li>
+<li>
+<a href="https://www.enfoquems.com.br/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/" target="_blank" rel="noopener noreferrer">Enfoque MS — Pacote fiscal prevê aperto em limite de gastos e tributos a bancos</a>
+</li>
+<li>
+<a href="https://ac24horas.com/2026/12/07/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/" target="_blank" rel="noopener noreferrer">ac24horas — Pacote fiscal prevê aperto em limite de gastos e tributos a bancos</a>
+</li>
+<li>
+<a href="https://www.roraimapress.com.br/noticia/9199/economia/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos.html" target="_blank" rel="noopener noreferrer">Roraima Press — Pacote fiscal prevê aperto em limite de gastos e tributos a bancos</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MT" data-search="CBS em 2027 muda o cálculo das margens dos supermercados e o custo de reposição Leiagora Brasil">
+<div class="source">Leiagora</div>
+<div class="meta">Brasil
+ · MT
+ · 07/12/2026 17:10</div>
+<h3>
+<a href="https://leiagora.com.br/cbs-em-2027-muda-o-calculo-das-margens-dos-supermercados-e-o-custo-de-reposicao/" target="_blank" rel="noopener noreferrer">CBS em 2027 muda o cálculo das margens dos supermercados e o custo de reposição</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 44 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="MA" data-search="Prefeitura de Açailândia é alvo de três apurações envolvendo contratos milionários de combustíveis, licitação do Nordestão e cobrança do IPTU Domingos Costa Brasil">
+<div class="source">Domingos Costa</div>
+<div class="meta">Brasil
+ · MA
+ · 06/12/2026 14:09</div>
+<h3>
+<a href="https://domingoscosta.com.br/prefeitura-de-acailandia-e-alvo-de-tres-apuracoes-envolvendo-contratos-milionarios-de-combustiveis-licitacao-do-nordestao-e-cobranca-do-iptu/" target="_blank" rel="noopener noreferrer">Prefeitura de Açailândia é alvo de três apurações envolvendo contratos milionários de combustíveis, licitação do Nordestão e cobrança do IPTU</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MT" data-search="Sinop renova outros dois contratos com a mesma empresa que escolheu sem licitação para o transporte escolar Repórter MT Brasil">
+<div class="source">Repórter MT</div>
+<div class="meta">Brasil
+ · MT
+ · 07/12/2026 13:18</div>
+<h3>
+<a href="https://www.reportermt.com.br/noticias/apos-autorizar-r-615-milhoes-sem-licitacao-prefeitura-renova-dois-contratos-de-transporte-escolar-com-a-mesma-empresa" target="_blank" rel="noopener noreferrer">Sinop renova outros dois contratos com a mesma empresa que escolheu sem licitação para o transporte escolar</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Indenizações por assédio e adoecimento mental no trabalho chegam a R$ 250 mil, aponta estudo Extra Brasil">
+<div class="source">Extra</div>
+<div class="meta">Brasil
+ · RJ
+ · 07/12/2026 15:50</div>
+<h3>
+<a href="https://extra.globo.com/economia/noticia/2026/12/indenizacoes-por-assedio-e-adoecimento-mental-no-trabalho-chegam-a-r-250-mil-aponta-estudo.ghtml" target="_blank" rel="noopener noreferrer">Indenizações por assédio e adoecimento mental no trabalho chegam a R$ 250 mil, aponta estudo</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AC" data-search="Mailza assina contrato com BNDES para estudos de água, esgoto e resíduos sólidos nos 22 municípios do Acre O Alto Acre Brasil">
+<div class="source">O Alto Acre</div>
+<div class="meta">Brasil
+ · AC
+ · 07/12/2026 20:28</div>
+<h3>
+<a href="https://oaltoacre.com/mailza-assina-contrato-com-bndes-para-estudos-de-agua-esgoto-e-residuos-solidos-nos-22-municipios-do-acre/" target="_blank" rel="noopener noreferrer">Mailza assina contrato com BNDES para estudos de água, esgoto e resíduos sólidos nos 22 municípios do Acre</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://noticiasdahora.com.br/politica/mailza-assina-contrato-com-bndes-para-estudos-de-universalizacao-dos-servicos-de-agua-esgoto-e-residuos-solidos-nos-22-municipios-do-acre/" target="_blank" rel="noopener noreferrer">Notícias da Hora — Mailza assina contrato com BNDES para estudos de universalização dos serviços de água, esgoto e resíduos sólidos nos 22 municípios do Acre</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AC" data-search="Acre firma contrato com BNDES para ampliar saneamento nos 22 municípios ContilNet Brasil">
+<div class="source">ContilNet</div>
+<div class="meta">Brasil
+ · AC
+ · 07/12/2026 20:05</div>
+<h3>
+<a href="https://contilnetnoticias.com.br/cotidiano/acre-firma-contrato-com-bndes-para-ampliar-saneamento-nos-22-municipios/" target="_blank" rel="noopener noreferrer">Acre firma contrato com BNDES para ampliar saneamento nos 22 municípios</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
