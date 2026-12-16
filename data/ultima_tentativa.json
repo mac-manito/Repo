@@ -1,6 +1,6 @@
 {
   "consultados": 691,
-  "com_manchetes": 369,
+  "com_manchetes": 345,
   "falhas": [
     {
       "veiculo": "+972 Magazine",
@@ -15,12 +15,12 @@
       "motivo": "feed sem itens recentes"
     },
     {
-      "veiculo": "A Gazeta do Amapá",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "A Hora do Sul",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "A Voz da Cidade",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "AAP",
@@ -55,15 +55,27 @@
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
+      "veiculo": "Acre Notícias",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Addis Standard",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Africa Uncensored",
+      "motivo": "feed sem itens recentes"
+    },
+    {
+      "veiculo": "Agora RN",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Agência FAPESP",
       "motivo": "feed sem itens recentes"
     },
     {
-      "veiculo": "Agência Mural",
+      "veiculo": "AjuNews",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -75,6 +87,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Al-Ghad",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Al-Masry Al-Youm",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -84,10 +100,6 @@
     },
     {
       "veiculo": "Amapá Online",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "Amazonas Notícias",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -100,10 +112,6 @@
     },
     {
       "veiculo": "Antara",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
-      "veiculo": "Aos Fatos",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -171,6 +179,14 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Blog do Elvis",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Blog do Magno",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Brasília Capital",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -185,10 +201,6 @@
     {
       "veiculo": "CCTV",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "CGN",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "CGTN",
@@ -219,6 +231,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "CartaCapital",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Catve",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -243,6 +259,10 @@
       "motivo": "feed sem itens recentes"
     },
     {
+      "veiculo": "Cleber Barbosa",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "CommonWealth",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -261,10 +281,6 @@
     {
       "veiculo": "Corriere della Sera",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Cuestión Pública",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "D24am",
@@ -291,6 +307,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Daraj",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Dataphyte",
       "motivo": "feed sem itens recentes"
     },
@@ -301,10 +321,6 @@
     {
       "veiculo": "De Fato",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "DeSmog",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Detik",
@@ -319,6 +335,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Difusora News",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Direkt36",
       "motivo": "feed sem itens recentes"
     },
@@ -328,7 +348,7 @@
     },
     {
       "veiculo": "Divergente",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Diário Corumbaense",
@@ -340,10 +360,6 @@
     },
     {
       "veiculo": "Diário da Região",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
-      "veiculo": "Diário de Notícias",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -363,12 +379,32 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Domingos Costa",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Dong-A Ilbo",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Doordarshan",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
       "veiculo": "EFE",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "ES Brasil",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "ES Hoje",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Eixo Capital",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "El Confidencial",
@@ -435,6 +471,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Folha do Amapá",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Folha do Sul Online",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -483,6 +523,10 @@
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
+      "veiculo": "Giro de Gravataí",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Global Times",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -519,10 +563,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "ICIJ",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "ITV",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -535,16 +575,20 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Intercept Brasil",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "Investigate Europe",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
       "veiculo": "IranWire",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "IrpiMedia",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Itatiaia",
@@ -679,6 +723,14 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "MCCI",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "MCP Notícias",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Mainichi Shimbun",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -719,8 +771,20 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Myanmar Now",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "ND Mais",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "NDTV",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "NF Notícias",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "NHK",
@@ -729,6 +793,10 @@
     {
       "veiculo": "NRC",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "NRK",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "NTA",
@@ -747,6 +815,18 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "New Straits Times",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "NewZimbabwe",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Newslaundry",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Next.ink",
       "motivo": "feed sem itens recentes"
     },
@@ -757,6 +837,10 @@
     {
       "veiculo": "O Dia (RJ)",
       "motivo": "feed sem itens recentes"
+    },
+    {
+      "veiculo": "O Estado CE",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "O Estado de S. Paulo (Estadão)",
@@ -783,16 +867,20 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "OCCRP",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
       "veiculo": "OhmyNews",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "OitoMeia",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Olhar Direto",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Ouestaf News",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "PB Agora",
@@ -819,12 +907,12 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Platformer",
+      "veiculo": "Plaza Pública",
       "motivo": "feed sem itens recentes"
     },
     {
-      "veiculo": "Plaza Pública",
-      "motivo": "feed sem itens recentes"
+      "veiculo": "Plural Curitiba",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Politico",
@@ -836,14 +924,14 @@
     },
     {
       "veiculo": "Portal Amirt",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Portal Eldo Gomes",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Portal Linguarudos",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "Portal da Tropical",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -865,10 +953,6 @@
     {
       "veiculo": "Proceso",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Project Multatuli",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Página/12",
@@ -895,10 +979,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "RDNews",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
       "veiculo": "RNZ",
       "motivo": "feed sem itens recentes"
     },
@@ -915,12 +995,16 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Rappler",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Rapport",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
       "veiculo": "Receita Federal",
-      "motivo": "feed sem itens recentes"
+      "motivo": "RSS especializado indisponível"
     },
     {
       "veiculo": "Record / R7",
@@ -932,7 +1016,11 @@
     },
     {
       "veiculo": "Revista Anfibia",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Revista Central",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Revista Piauí",
@@ -984,15 +1072,15 @@
     },
     {
       "veiculo": "STJ",
-      "motivo": "feed sem itens recentes"
+      "motivo": "RSS especializado indisponível"
+    },
+    {
+      "veiculo": "SVT",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Sagres",
       "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "Saiba Mais",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Semana",
@@ -1011,12 +1099,24 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "SiteBarra",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Sky News",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Sobral Online",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Sunday Times (África do Sul)",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Século Diário",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Süddeutsche Zeitung",
@@ -1056,11 +1156,7 @@
     },
     {
       "veiculo": "Tapajós de Fato",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "Teixeira News",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Televisa (N+)",
@@ -1107,6 +1203,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "The Elephant",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "The Fourth Estate",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1123,23 +1223,11 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "The Indian Express",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
       "veiculo": "The Jakarta Post",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "The Kākā",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
       "veiculo": "The Markup",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "The Marshall Project",
       "motivo": "feed sem itens recentes"
     },
     {
@@ -1200,7 +1288,7 @@
     },
     {
       "veiculo": "Toronto Star",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Tortoise Media",
@@ -1227,7 +1315,7 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "WSCom",
+      "veiculo": "Vorágine",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -1271,12 +1359,20 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "amaBhungane",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "bianet",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
       "veiculo": "heise online",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "iStories / Vazhnye Istorii",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "la Repubblica",
@@ -1291,5 +1387,5 @@
       "motivo": "sem feed (verificado recentemente)"
     }
   ],
-  "gerada_em": "2026-12-15T04:25:11.730446-03:00"
+  "gerada_em": "2026-12-16T01:40:42.847181-03:00"
 }
