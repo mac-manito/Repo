@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 17/12/2026 às 13:20 · Brasília<br>385 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 70 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 16/12/2026 20:28</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/policia-recupera-mais-de-us-200-milhoes-em-chips-roubados-da-nvidia/" target="_blank" rel="noopener noreferrer">Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Ar-condicionado inteligente: 10 modelos com Wi-Fi, IA e controle por aplicativo Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 16/12/2026 18:45</div>
+<h3>
+<a href="https://tecnoblog.net/guias/melhor-ar-condicionado-inteligente/" target="_blank" rel="noopener noreferrer">Ar-condicionado inteligente: 10 modelos com Wi-Fi, IA e controle por aplicativo</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="China says Donald Trump and Xi Jinping agreed to &#34;cooperate&#34; on chips Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 16/12/2026 12:14</div>
+<h3>
+<a href="https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/" target="_blank" rel="noopener noreferrer">China says Donald Trump and Xi Jinping agreed to &#34;cooperate&#34; on chips</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 15/12/2026 15:49</div>
+<h3>
+<a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/" target="_blank" rel="noopener noreferrer">Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Enfim, um aplicativo de e-mail decente para Linux? Manual do Usuário Brasil">
+<div class="source">Manual do Usuário</div>
+<div class="meta">Brasil
+ · 15/12/2026 10:44</div>
+<h3>
+<a href="https://manualdousuario.net/merkuro-mail-app-email-linux/" target="_blank" rel="noopener noreferrer">Enfim, um aplicativo de e-mail decente para Linux?</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 198 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="States sue OpenAI, Anthropic, other labs to halt frontier AI development Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 16/12/2026 16:25</div>
+<h3>
+<a href="https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai" target="_blank" rel="noopener noreferrer">States sue OpenAI, Anthropic, other labs to halt frontier AI development</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Śledztwo Anthropic, OpenAI i Meta ujawniło, jak rosyjska firma werbowała na wojnę za pomocą AI Gazeta Wyborcza Polônia">
+<div class="source">Gazeta Wyborcza</div>
+<div class="meta">Polônia
+ · 16/12/2026 09:15</div>
+<h3>
+<a href="https://wyborcza.pl/7,75399,33183138,sledztwo-anthropic-openai-i-meta-ujawnilo-jak-rosyjska-firma.html" target="_blank" rel="noopener noreferrer">Śledztwo Anthropic, OpenAI i Meta ujawniło, jak rosyjska firma werbowała na wojnę za pomocą AI</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Adobe cria botão para desligar toda a IA generativa do Photoshop Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 17/12/2026 13:18</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/adobe-cria-botao-para-desligar-toda-a-ia-generativa-do-photoshop/" target="_blank" rel="noopener noreferrer">Adobe cria botão para desligar toda a IA generativa do Photoshop</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 17/12/2026 12:14</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/" target="_blank" rel="noopener noreferrer">“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Não sei o que pedir a um agente de IA Manual do Usuário Brasil">
+<div class="source">Manual do Usuário</div>
+<div class="meta">Brasil
+ · 17/12/2026 10:55</div>
+<h3>
+<a href="https://manualdousuario.net/agentes-ia-muse-dots-duet/" target="_blank" rel="noopener noreferrer">Não sei o que pedir a um agente de IA</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="NSA coordination delayed OpenAI and Anthropic&#39;s encryption warnings by up to seven weeks Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 14/12/2026 07:00</div>
+<h3>
+<a href="https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic" target="_blank" rel="noopener noreferrer">NSA coordination delayed OpenAI and Anthropic&#39;s encryption warnings by up to seven weeks</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Pesquisador chinês usa IA da OpenAI para encontrar falha teórica na criptografia Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 17/12/2026 12:50</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/pesquisador-chines-usa-ia-da-openai-para-encontrar-falha-teorica-na-criptografia.shtml" target="_blank" rel="noopener noreferrer">Pesquisador chinês usa IA da OpenAI para encontrar falha teórica na criptografia</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 33 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist South China Morning Post China">
+<div class="source">South China Morning Post</div>
+<div class="meta">China
+ · 17/12/2026 09:00</div>
+<h3>
+<a href="https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist" target="_blank" rel="noopener noreferrer">US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 17/12/2026 02:50</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261216061907.htm" target="_blank" rel="noopener noreferrer">Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="NASA’s Roman Space Telescope just captured 300 million stars in a single image ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 16/12/2026 23:57</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261212012820.htm" target="_blank" rel="noopener noreferrer">NASA’s Roman Space Telescope just captured 300 million stars in a single image</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural” El País Espanha">
+<div class="source">El País</div>
+<div class="meta">Espanha
+ · 17/12/2026 13:00</div>
+<h3>
+<a href="https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html" target="_blank" rel="noopener noreferrer">La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Estudante sergipano conquista Prêmio Jovem Cientista 2026 g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 17/12/2026 12:50</div>
+<h3>
+<a href="https://g1.globo.com/se/sergipe/noticia/2026/12/17/estudante-sergipano-conquista-premio-jovem-cientista-2026.ghtml" target="_blank" rel="noopener noreferrer">Estudante sergipano conquista Prêmio Jovem Cientista 2026</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 42 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="RO" data-search="Toffoli nega pedido para adiar início da cobrança da CBS e do IBS da reforma tributária News Rondônia Brasil">
+<div class="source">News Rondônia</div>
+<div class="meta">Brasil
+ · RO
+ · 16/12/2026 07:42</div>
+<h3>
+<a href="https://newsrondonia.com.br/politica/2026/12/16/toffoli-nega-pedido-para-adiar-inicio-da-cobranca-da-cbs-e-do-ibs-da-reforma-tributaria/" target="_blank" rel="noopener noreferrer">Toffoli nega pedido para adiar início da cobrança da CBS e do IBS da reforma tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Empresas ganham mais prazo para acertar CBS e IBS até outubro de 2027 A Crítica MS Brasil">
+<div class="source">A Crítica MS</div>
+<div class="meta">Brasil
+ · MS
+ · 17/12/2026 12:42</div>
+<h3>
+<a href="https://acritica.net/economia/receita-comite-gestor-ampliam-prazo-pagar-cbs-ibs-2027/" target="_blank" rel="noopener noreferrer">Empresas ganham mais prazo para acertar CBS e IBS até outubro de 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Empresas têm até domingo para cancelar opções pelo Simples e por regime de IBS/CBS Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 17/12/2026 12:00</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/empresas-tem-ate-domingo-para-cancelar-opcoes-pelo-simples-e-por-regime-de-ibscbs.shtml" target="_blank" rel="noopener noreferrer">Empresas têm até domingo para cancelar opções pelo Simples e por regime de IBS/CBS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="STJ discute hoje (17) competência judicial para ações de IBS e CBS Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 17/12/2026 11:15</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/" target="_blank" rel="noopener noreferrer">STJ discute hoje (17) competência judicial para ações de IBS e CBS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="CBS e IBS 2027: ato adia pagamento e exige antecipação Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 17/12/2026 09:30</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/" target="_blank" rel="noopener noreferrer">CBS e IBS 2027: ato adia pagamento e exige antecipação</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária Extra Brasil">
+<div class="source">Extra</div>
+<div class="meta">Brasil
+ · RJ
+ · 10/12/2026 08:43</div>
+<h3>
+<a href="https://extra.globo.com/economia/noticia/2026/12/senado-define-aliquota-da-cbs-em-105percent-a-menos-de-um-mes-do-inicio-da-vigencia-da-reforma-tributaria.ghtml" target="_blank" rel="noopener noreferrer">Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 17/12/2026 13:00</div>
+<h3>
+<a href="https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml" target="_blank" rel="noopener noreferrer">Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MA" data-search="Empresas têm até domingo para rever regime tributário Jornal Pequeno Brasil">
+<div class="source">Jornal Pequeno</div>
+<div class="meta">Brasil
+ · MA
+ · 17/12/2026 12:32</div>
+<h3>
+<a href="https://jornalpequeno.com.br/2026/12/17/empresas-tem-ate-domingo-para-rever-regime-tributario/" target="_blank" rel="noopener noreferrer">Empresas têm até domingo para rever regime tributário</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 49 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="PR" data-search="Contrato do transporte público de Curitiba será prorrogado Bem Paraná Brasil">
+<div class="source">Bem Paraná</div>
+<div class="meta">Brasil
+ · PR
+ · 17/12/2026 12:43</div>
+<h3>
+<a href="https://www.bemparana.com.br/noticias/parana/transporte-publico-curitiba-cancelada-licitacao/" target="_blank" rel="noopener noreferrer">Contrato do transporte público de Curitiba será prorrogado</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Veja os valores do primeiro contrato profissional do filho de CR7 A Tarde Brasil">
+<div class="source">A Tarde</div>
+<div class="meta">Brasil
+ · BA
+ · 17/12/2026 09:05</div>
+<h3>
+<a href="https://atarde.com.br/esportes/veja-os-valores-do-primeiro-contrato-profissional-do-filho-de-cr7-1412943" target="_blank" rel="noopener noreferrer">Veja os valores do primeiro contrato profissional do filho de CR7</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RR" data-search="Justiça determina bloqueio de até R$ 644 mil em investigação sobre licitações do DNIT em Roraima Roraima Press Brasil">
+<div class="source">Roraima Press</div>
+<div class="meta">Brasil
+ · RR
+ · 17/12/2026 08:50</div>
+<h3>
+<a href="https://www.roraimapress.com.br/noticia/9504/boa-vista/roraima-em-pauta/justica-determina-bloqueio-de-ate-r-644-mil-em-investigacao-sobre-licitacoes-do-dnit-em-roraima.html" target="_blank" rel="noopener noreferrer">Justiça determina bloqueio de até R$ 644 mil em investigação sobre licitações do DNIT em Roraima</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Polícia e MP deflagram nova fase de operação contra cartel que fraudou centenas de licitações de remédios O Globo Brasil">
+<div class="source">O Globo</div>
+<div class="meta">Brasil
+ · 17/12/2026 08:37</div>
+<h3>
+<a href="https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/17/policia-e-mp-deflagram-nova-fase-de-operacao-contra-cartel-que-fraudou-centenas-de-licitacoes-de-remedios.ghtml" target="_blank" rel="noopener noreferrer">Polícia e MP deflagram nova fase de operação contra cartel que fraudou centenas de licitações de remédios</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Justiça decreta falência de rede varejista no RN Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 16/12/2026 15:15</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81854/justica-decreta-falencia-de-rede-varejista-no-rn/" target="_blank" rel="noopener noreferrer">Justiça decreta falência de rede varejista no RN</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>

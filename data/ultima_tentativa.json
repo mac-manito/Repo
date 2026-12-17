@@ -1,6 +1,6 @@
 {
   "consultados": 691,
-  "com_manchetes": 375,
+  "com_manchetes": 385,
   "falhas": [
     {
       "veiculo": "+972 Magazine",
@@ -29,10 +29,6 @@
     {
       "veiculo": "ABS-CBN",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "ACidade ON",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "AF Notícias",
@@ -84,10 +80,6 @@
     },
     {
       "veiculo": "Amazonas Notícias",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
-      "veiculo": "An-Nahar",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -219,10 +211,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "China Digital Times",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "China Times",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -307,10 +295,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Disclose",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Divergente",
       "motivo": "feed sem itens recentes"
     },
@@ -337,10 +321,6 @@
     {
       "veiculo": "Diário do Aço",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Diário do Comércio MG",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Diário do Povo (People's Daily)",
@@ -459,10 +439,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Garbage Day",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Gazeta Digital",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -535,6 +511,10 @@
       "motivo": "feed sem itens recentes"
     },
     {
+      "veiculo": "IrpiMedia",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Itatiaia",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -549,10 +529,6 @@
     {
       "veiculo": "Jornal Cruzeiro do Sul",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Jornal Folha do Agreste",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Jornal O Amapá",
@@ -597,10 +573,6 @@
     {
       "veiculo": "KBS",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "KRIK",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Kan",
@@ -1115,20 +1087,12 @@
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
-      "veiculo": "The Markup",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "The Monthly",
+      "veiculo": "The Marshall Project",
       "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "The National",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "The News Minute",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "The Reporters' Collective",
@@ -1176,7 +1140,7 @@
     },
     {
       "veiculo": "Toronto Star",
-      "motivo": "feed não encontrado ou fora do ar"
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Tortoise Media",
@@ -1247,10 +1211,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "amaBhungane",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "bianet",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1267,5 +1227,5 @@
       "motivo": "sem feed (verificado recentemente)"
     }
   ],
-  "gerada_em": "2026-12-16T16:49:11.080877-03:00"
+  "gerada_em": "2026-12-17T13:20:03.368160-03:00"
 }
