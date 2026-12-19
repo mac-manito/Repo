@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 19/12/2026 às 12:23 · Brasília<br>374 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 44 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="PTDF Trains 230 Nigerians in Software Engineering, Hardware Maintenance ThisDay Nigéria">
+<div class="source">ThisDay</div>
+<div class="meta">Nigéria
+ · 19/12/2026 09:01</div>
+<h3>
+<a href="https://www.thisdaylive.com/2026/12/19/ptdf-trains-230-nigerians-in-software-engineering-hardware-maintenance/" target="_blank" rel="noopener noreferrer">PTDF Trains 230 Nigerians in Software Engineering, Hardware Maintenance</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="IA e computação quântica: os novos desafios da segurança digital Exame Brasil">
+<div class="source">Exame</div>
+<div class="meta">Brasil
+ · 19/12/2026 07:00</div>
+<h3>
+<a href="https://exame.com/future-of-money/ia-e-computacao-quantica-os-novos-desafios-da-seguranca-digital/" target="_blank" rel="noopener noreferrer">IA e computação quântica: os novos desafios da segurança digital</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 16/12/2026 20:28</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/policia-recupera-mais-de-us-200-milhoes-em-chips-roubados-da-nvidia/" target="_blank" rel="noopener noreferrer">Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 18/12/2026 12:59</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/" target="_blank" rel="noopener noreferrer">Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="State Department takes systems offline amid cybersecurity investigation Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 18/12/2026 17:48</div>
+<h3>
+<a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank" rel="noopener noreferrer">State Department takes systems offline amid cybersecurity investigation</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 203 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="&#34;AI Chernobyl&#34;: Inside the safety brain drain hitting OpenAI, Anthropic and Google Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 19/12/2026 12:05</div>
+<h3>
+<a href="https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain" target="_blank" rel="noopener noreferrer">&#34;AI Chernobyl&#34;: Inside the safety brain drain hitting OpenAI, Anthropic and Google</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 19/12/2026 11:02</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-diz-que-ampliou-limitacoes-do-claude-em-pesquisas-de-inteligencia-artificial.shtml" target="_blank" rel="noopener noreferrer">Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="IA com direitos e bem-estar? É isso que a Anthropic está discutindo antes de lançar nova versão do Claude O Globo Brasil">
+<div class="source">O Globo</div>
+<div class="meta">Brasil
+ · 19/12/2026 04:00</div>
+<h3>
+<a href="https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/19/ia-com-direitos-e-bem-estar-e-isso-que-a-anthropic-esta-discutindo-antes-de-lancar-nova-versao-do-claude.ghtml" target="_blank" rel="noopener noreferrer">IA com direitos e bem-estar? É isso que a Anthropic está discutindo antes de lançar nova versão do Claude</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Agilize integra serviços ao ChatGPT, Claude e Gemini Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 18/12/2026 16:27</div>
+<h3>
+<a href="https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml" target="_blank" rel="noopener noreferrer">Agilize integra serviços ao ChatGPT, Claude e Gemini</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="States sue OpenAI, Anthropic, other labs to halt frontier AI development Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 16/12/2026 16:25</div>
+<h3>
+<a href="https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai" target="_blank" rel="noopener noreferrer">States sue OpenAI, Anthropic, other labs to halt frontier AI development</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Anthropic paga a cientistas para provarem descobertas da IA Observador Portugal">
+<div class="source">Observador</div>
+<div class="meta">Portugal
+ · 19/12/2026 09:29</div>
+<h3>
+<a href="https://observador.pt/2026/12/19/anthropic-oferece-100-milhoes-de-dolares-a-cientistas-para-comprovarem-descobertas-da-ia/" target="_blank" rel="noopener noreferrer">Anthropic paga a cientistas para provarem descobertas da IA</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein Der Spiegel Alemanha">
+<div class="source">Der Spiegel</div>
+<div class="meta">Alemanha
+ · 19/12/2026 09:10</div>
+<h3>
+<a href="https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40" target="_blank" rel="noopener noreferrer">Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 23 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science ProPublica EUA">
+<div class="source">ProPublica</div>
+<div class="meta">EUA
+ · 17/12/2026 15:00</div>
+<h3>
+<a href="https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture" target="_blank" rel="noopener noreferrer">Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 17/12/2026 02:50</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261216061907.htm" target="_blank" rel="noopener noreferrer">Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="NASA’s Roman Space Telescope just captured 300 million stars in a single image ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 16/12/2026 23:57</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261212012820.htm" target="_blank" rel="noopener noreferrer">NASA’s Roman Space Telescope just captured 300 million stars in a single image</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AL" data-search="O que aliens veriam se flagrassem a Terra com telescópio? Nova foto da NASA mostra TNH1 Brasil">
+<div class="source">TNH1</div>
+<div class="meta">Brasil
+ · AL
+ · 18/12/2026 20:52</div>
+<h3>
+<a href="https://www.tnh1.com.br/noticia/nid/o-que-aliens-veriam-se-flagrassem-a-terra-com-telescopio-nova-foto-da-nasa-mostra/" target="_blank" rel="noopener noreferrer">O que aliens veriam se flagrassem a Terra com telescópio? Nova foto da NASA mostra</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover first new land mammal in the US for 88 years The Guardian Reino Unido">
+<div class="source">The Guardian</div>
+<div class="meta">Reino Unido
+ · 18/12/2026 19:38</div>
+<h3>
+<a href="https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered" target="_blank" rel="noopener noreferrer">Scientists discover first new land mammal in the US for 88 years</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered" target="_blank" rel="noopener noreferrer">The Guardian Australia — Scientists discover first new land mammal in the US for 88 years</a>
+</li>
+</ul>
+</details>
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 51 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027 A Crítica MS Brasil">
+<div class="source">A Crítica MS</div>
+<div class="meta">Brasil
+ · MS
+ · 19/12/2026 12:00</div>
+<h3>
+<a href="https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/" target="_blank" rel="noopener noreferrer">Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027 JOTA Brasil">
+<div class="source">JOTA</div>
+<div class="meta">Brasil
+ · 19/12/2026 10:12</div>
+<h3>
+<a href="https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027" target="_blank" rel="noopener noreferrer">Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Carf mantém cobranças de IRPJ e CSLL por transferência de ágio JOTA Brasil">
+<div class="source">JOTA</div>
+<div class="meta">Brasil
+ · 18/12/2026 07:02</div>
+<h3>
+<a href="https://www.jota.info/tributos/carf-mantem-cobrancas-de-irpj-e-csll-por-transferencia-de-agio" target="_blank" rel="noopener noreferrer">Carf mantém cobranças de IRPJ e CSLL por transferência de ágio</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Receita Federal limita uso de outros tributos para compensar CBS Folha de S.Paulo Brasil">
+<div class="source">Folha de S.Paulo</div>
+<div class="meta">Brasil
+ · 18/12/2026 19:31</div>
+<h3>
+<a href="https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml" target="_blank" rel="noopener noreferrer">Receita Federal limita uso de outros tributos para compensar CBS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Drawback dispensa habilitação extra para IBS e CBS até 2027 Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 18/12/2026 15:30</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/" target="_blank" rel="noopener noreferrer">Drawback dispensa habilitação extra para IBS e CBS até 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="STF mantém cronograma da CBS e do IBS para 2027 Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 18/12/2026 14:15</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/" target="_blank" rel="noopener noreferrer">STF mantém cronograma da CBS e do IBS para 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária Extra Brasil">
+<div class="source">Extra</div>
+<div class="meta">Brasil
+ · RJ
+ · 10/12/2026 08:43</div>
+<h3>
+<a href="https://extra.globo.com/economia/noticia/2026/12/senado-define-aliquota-da-cbs-em-105percent-a-menos-de-um-mes-do-inicio-da-vigencia-da-reforma-tributaria.ghtml" target="_blank" rel="noopener noreferrer">Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MA" data-search="Brandão anuncia redução do ICMS da cesta básica para 7%, acumulando uma diminuição de 41,67% na carga tributária desde 2022 Domingos Costa Brasil">
+<div class="source">Domingos Costa</div>
+<div class="meta">Brasil
+ · MA
+ · 19/12/2026 08:04</div>
+<h3>
+<a href="https://domingoscosta.com.br/brandao-anuncia-reducao-do-icms-da-cesta-basica-para-7-acumulando-uma-diminuicao-de-4167-na-carga-tributaria-desde-2022/" target="_blank" rel="noopener noreferrer">Brandão anuncia redução do ICMS da cesta básica para 7%, acumulando uma diminuição de 41,67% na carga tributária desde 2022</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 47 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="GO" data-search="Estágio é porta de entrada, não vaga CLT de segunda linha O Hoje Brasil">
+<div class="source">O Hoje</div>
+<div class="meta">Brasil
+ · GO
+ · 19/12/2026 10:00</div>
+<h3>
+<a href="https://ohoje.com/2026/12/19/estagio-e-porta-de-entrada-nao-vaga-clt-de-segunda-linha/" target="_blank" rel="noopener noreferrer">Estágio é porta de entrada, não vaga CLT de segunda linha</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing elDiario.es Espanha">
+<div class="source">elDiario.es</div>
+<div class="meta">Espanha
+ · 18/12/2026 17:43</div>
+<h3>
+<a href="https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html" target="_blank" rel="noopener noreferrer">Las hijas de Zapatero entregan al juez 127 facturas y contratos para justificar su actividad de marketing</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AM" data-search="‘Pejotizar funcionários CLT é uma ilegalidade’, alerta advogada A Crítica Brasil">
+<div class="source">A Crítica</div>
+<div class="meta">Brasil
+ · AM
+ · 19/12/2026 11:45</div>
+<h3>
+<a href="https://www.acritica.com/geral/pejotizar-funcionarios-clt-e-uma-ilegalidade-alerta-advogada/" target="_blank" rel="noopener noreferrer">‘Pejotizar funcionários CLT é uma ilegalidade’, alerta advogada</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RO" data-search="Licitação de R$ 31 milhões foi aberta na gestão Fúria e relatório do TCE não aponta Tony Pablo como responsável Expressão Rondônia Brasil">
+<div class="source">Expressão Rondônia</div>
+<div class="meta">Brasil
+ · RO
+ · 19/12/2026 11:22</div>
+<h3>
+<a href="https://expressaorondonia.com.br/licitacao-de-r-31-milhoes-foi-aberta-na-gestao-furia-e-relatorio-do-tce-nao-aponta-tony-pablo-como-responsavel/" target="_blank" rel="noopener noreferrer">Licitação de R$ 31 milhões foi aberta na gestão Fúria e relatório do TCE não aponta Tony Pablo como responsável</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://extraderondonia.com.br/2026/12/19/licitacao-de-r-31-milhoes-foi-aberta-na-gestao-furia-e-relatorio-do-tce-nao-aponta-tony-pablo-como-responsavel/" target="_blank" rel="noopener noreferrer">Extra de Rondônia — Licitação de R$ 31 milhões foi aberta na gestão Fúria e relatório do TCE não aponta Tony Pablo como responsável</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Contratos milionários de informática com a prefeitura de Salvador têm indícios de jogo combinado Metro1 Brasil">
+<div class="source">Metro1</div>
+<div class="meta">Brasil
+ · BA
+ · 19/12/2026 11:03</div>
+<h3>
+<a href="https://www.metro1.com.br/noticias/metropolitica/193099,contratos-milionarios-de-informatica-com-a-prefeitura-de-salvador-tem-indicios-de-jogo-combinado" target="_blank" rel="noopener noreferrer">Contratos milionários de informática com a prefeitura de Salvador têm indícios de jogo combinado</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
