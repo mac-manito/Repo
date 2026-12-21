@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 21/12/2026 às 16:42 · Brasília<br>348 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 44 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="State Department takes systems offline amid cybersecurity investigation Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 18/12/2026 17:48</div>
+<h3>
+<a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank" rel="noopener noreferrer">State Department takes systems offline amid cybersecurity investigation</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="China Warns Of ‘Resolute Measures’ After US Senate Passes Chip Restriction Bills Channels TV Nigéria">
+<div class="source">Channels TV</div>
+<div class="meta">Nigéria
+ · 21/12/2026 15:09</div>
+<h3>
+<a href="https://www.channelstv.com/2026/12/21/china-warns-of-resolute-measures-after-us-senate-passes-chip-restriction-bills/" target="_blank" rel="noopener noreferrer">China Warns Of ‘Resolute Measures’ After US Senate Passes Chip Restriction Bills</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="China threatens ‘measures’ against US laws to restrict AI chip exports KBC Quênia">
+<div class="source">KBC</div>
+<div class="meta">Quênia
+ · 21/12/2026 11:41</div>
+<h3>
+<a href="https://www.kbc.co.ke/china-threatens-measures-against-us-laws-to-restrict-ai-chip-exports/" target="_blank" rel="noopener noreferrer">China threatens ‘measures’ against US laws to restrict AI chip exports</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei South China Morning Post China">
+<div class="source">South China Morning Post</div>
+<div class="meta">China
+ · 21/12/2026 07:00</div>
+<h3>
+<a href="https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei" target="_blank" rel="noopener noreferrer">Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RS" data-search="Contrabandistas desviam rota de chips de IA pela Europa O Sul Brasil">
+<div class="source">O Sul</div>
+<div class="meta">Brasil
+ · RS
+ · 20/12/2026 21:53</div>
+<h3>
+<a href="https://www.osul.com.br/contrabandistas-desviam-rota-de-chips-de-ia-pela-europa/" target="_blank" rel="noopener noreferrer">Contrabandistas desviam rota de chips de IA pela Europa</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 269 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 21/12/2026 10:45</div>
+<h3>
+<a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models" target="_blank" rel="noopener noreferrer">SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="&#34;AI Chernobyl&#34;: Inside the safety brain drain hitting OpenAI, Anthropic and Google Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 19/12/2026 12:05</div>
+<h3>
+<a href="https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain" target="_blank" rel="noopener noreferrer">&#34;AI Chernobyl&#34;: Inside the safety brain drain hitting OpenAI, Anthropic and Google</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI Il Post Itália">
+<div class="source">Il Post</div>
+<div class="meta">Itália
+ · 19/12/2026 15:26</div>
+<h3>
+<a href="https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/" target="_blank" rel="noopener noreferrer">Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Após incidente, OpenAI oferece a empresas selecionadas acesso a modelos de IA Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 21/12/2026 16:27</div>
+<h3>
+<a href="https://valor.globo.com/empresas/noticia/2026/12/21/apos-incidente-openai-oferece-a-empresas-selecionadas-acesso-a-modelos-de-ia.ghtml" target="_blank" rel="noopener noreferrer">Após incidente, OpenAI oferece a empresas selecionadas acesso a modelos de IA</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RO" data-search="Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados Expressão Rondônia Brasil">
+<div class="source">Expressão Rondônia</div>
+<div class="meta">Brasil
+ · RO
+ · 21/12/2026 15:04</div>
+<h3>
+<a href="https://expressaorondonia.com.br/apos-falha-com-agentes-de-ia-openai-anuncia-acesso-restrito-a-modelos-avancados/" target="_blank" rel="noopener noreferrer">Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml" target="_blank" rel="noopener noreferrer">g1 — Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="OpenAI oferece a empresas selecionadas acesso a poderosos modelos internos de IA após agentes saírem do roteiro Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 21/12/2026 14:26</div>
+<h3>
+<a href="https://valor.globo.com/inovacao/noticia/2026/12/21/openai-oferece-a-empresas-selecionadas-acesso-a-poderosos-modelos-internos-de-ia-apos-agentes-sairem-do-roteiro.ghtml" target="_blank" rel="noopener noreferrer">OpenAI oferece a empresas selecionadas acesso a poderosos modelos internos de IA após agentes saírem do roteiro</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.portaldoholanda.com.br/articles/1019010" target="_blank" rel="noopener noreferrer">Portal do Holanda — OpenAI oferece a empresas selecionadas acesso a poderosos modelos internos de IA após agentes saírem do roteiro</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="ChatGPT repete Gemini e ganha vídeo no modo Live Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 21/12/2026 13:51</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/" target="_blank" rel="noopener noreferrer">ChatGPT repete Gemini e ganha vídeo no modo Live</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 30 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science ProPublica EUA">
+<div class="source">ProPublica</div>
+<div class="meta">EUA
+ · 17/12/2026 15:00</div>
+<h3>
+<a href="https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture" target="_blank" rel="noopener noreferrer">Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover a bizarre worm that deletes 61% of its own DNA ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 21/12/2026 10:00</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261218015837.htm" target="_blank" rel="noopener noreferrer">Scientists discover a bizarre worm that deletes 61% of its own DNA</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="A 72-year-old invention could unlock more powerful quantum computers ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 19/12/2026 11:11</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261215010444.htm" target="_blank" rel="noopener noreferrer">A 72-year-old invention could unlock more powerful quantum computers</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Doação privada para a ciência ganha terreno no Brasil Nexo Jornal Brasil">
+<div class="source">Nexo Jornal</div>
+<div class="meta">Brasil
+ · 21/12/2026 14:58</div>
+<h3>
+<a href="https://www.nexojornal.com.br/externo/2026/12/21/doacao-ciencia-brasil-investimento-filantropia" target="_blank" rel="noopener noreferrer">Doação privada para a ciência ganha terreno no Brasil</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists make recyclable plastic from carbon dioxide in double advance The Guardian Reino Unido">
+<div class="source">The Guardian</div>
+<div class="meta">Reino Unido
+ · 21/12/2026 10:00</div>
+<h3>
+<a href="https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide" target="_blank" rel="noopener noreferrer">Scientists make recyclable plastic from carbon dioxide in double advance</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide" target="_blank" rel="noopener noreferrer">The Guardian Australia — Scientists make recyclable plastic from carbon dioxide in double advance</a>
+</li>
+</ul>
+</details>
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 97 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="PI" data-search="Prazo para cancelar opção de IBS e CBS no Simples Nacional termina neste domingo (20) O Dia Brasil">
+<div class="source">O Dia</div>
+<div class="meta">Brasil
+ · PI
+ · 20/12/2026 12:44</div>
+<h3>
+<a href="https://portalodia.com/noticias/geral/prazo-para-cancelar-opcao-de-ibs-e-cbs-no-simples-nacional-termina-neste-domingo-20-600004786.html" target="_blank" rel="noopener noreferrer">Prazo para cancelar opção de IBS e CBS no Simples Nacional termina neste domingo (20)</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 21/12/2026 15:45</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/" target="_blank" rel="noopener noreferrer">Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 21/12/2026 12:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/" target="_blank" rel="noopener noreferrer">Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária Extra Brasil">
+<div class="source">Extra</div>
+<div class="meta">Brasil
+ · RJ
+ · 10/12/2026 08:43</div>
+<h3>
+<a href="https://extra.globo.com/economia/noticia/2026/12/senado-define-aliquota-da-cbs-em-105percent-a-menos-de-um-mes-do-inicio-da-vigencia-da-reforma-tributaria.ghtml" target="_blank" rel="noopener noreferrer">Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP JOTA Brasil">
+<div class="source">JOTA</div>
+<div class="meta">Brasil
+ · 21/12/2026 07:21</div>
+<h3>
+<a href="https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp" target="_blank" rel="noopener noreferrer">Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Toffoli homologa acordo e adia para março nova etapa da reforma tributária A Crítica MS Brasil">
+<div class="source">A Crítica MS</div>
+<div class="meta">Brasil
+ · MS
+ · 21/12/2026 16:15</div>
+<h3>
+<a href="https://acritica.net/economia/toffoli-homologa-acordo-adia-para-marco-nova-etapa-reforma-tributaria/" target="_blank" rel="noopener noreferrer">Toffoli homologa acordo e adia para março nova etapa da reforma tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="STF homologa acordo e adia para março cobrança de novos tributos Campo Grande News Brasil">
+<div class="source">Campo Grande News</div>
+<div class="meta">Brasil
+ · MS
+ · 21/12/2026 16:05</div>
+<h3>
+<a href="https://www.campograndenews.com.br/economia/stf-homologa-acordo-e-adia-para-marco-cobranca-de-novos-tributos" target="_blank" rel="noopener noreferrer">STF homologa acordo e adia para março cobrança de novos tributos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="STF oficializa adiamento da reforma tributária para março de 2027 JD1 Notícias Brasil">
+<div class="source">JD1 Notícias</div>
+<div class="meta">Brasil
+ · MS
+ · 21/12/2026 15:56</div>
+<h3>
+<a href="https://www.jd1noticias.com/justica/2026/12/21/stf-oficializa-adiamento-da-reforma-tributaria-para-marco-de-2027.html" target="_blank" rel="noopener noreferrer">STF oficializa adiamento da reforma tributária para março de 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 41 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="AM" data-search="Nhamundá compra R$ 1,6 milhão em combustível sem licitação, com gasolina a R$ 9,39 e diesel vindo de Parintins Amazonas Notícias Brasil">
+<div class="source">Amazonas Notícias</div>
+<div class="meta">Brasil
+ · AM
+ · 21/12/2026 15:39</div>
+<h3>
+<a href="https://amazonasnoticias.com.br/nhamunda-compra-r-16-milhao-em-combustivel-sem-licitacao-com-gasolina-a-r-939-e-diesel-vindo-de-parintins/" target="_blank" rel="noopener noreferrer">Nhamundá compra R$ 1,6 milhão em combustível sem licitação, com gasolina a R$ 9,39 e diesel vindo de Parintins</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Governo de MG firma acordo de R$ 222,8 milhões com Accenture após investigação sobre fraudes em licitações g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 21/12/2026 15:11</div>
+<h3>
+<a href="https://g1.globo.com/mg/minas-gerais/noticia/2026/12/21/governo-de-mg-firma-acordo-de-r-2228-milhoes-com-accenture-apos-investigacao-sobre-fraudes-em-licitacoes.ghtml" target="_blank" rel="noopener noreferrer">Governo de MG firma acordo de R$ 222,8 milhões com Accenture após investigação sobre fraudes em licitações</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PA" data-search="Agência de proteção de dados publica edital para cargo de nível superior Ver-o-Fato Brasil">
+<div class="source">Ver-o-Fato</div>
+<div class="meta">Brasil
+ · PA
+ · 21/12/2026 12:36</div>
+<h3>
+<a href="https://ver-o-fato.com.br/concurso-anpd-50-vagas/" target="_blank" rel="noopener noreferrer">Agência de proteção de dados publica edital para cargo de nível superior</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PB" data-search="Presidente do TJPB diz que BRB não descumpriu contrato firmado entre as entidades Jornal da Paraíba Brasil">
+<div class="source">Jornal da Paraíba</div>
+<div class="meta">Brasil
+ · PB
+ · 21/12/2026 08:59</div>
+<h3>
+<a href="https://jornaldaparaiba.com.br/politica/pleno-poder/presidente-do-tjpb-diz-que-brb-nao-descumpriu-contrato-firmado-entre-as-entidades" target="_blank" rel="noopener noreferrer">Presidente do TJPB diz que BRB não descumpriu contrato firmado entre as entidades</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RO" data-search="Seduc alugou carros de ata anulada e TCE suspendeu contrato News Rondônia Brasil">
+<div class="source">News Rondônia</div>
+<div class="meta">Brasil
+ · RO
+ · 20/12/2026 12:07</div>
+<h3>
+<a href="https://newsrondonia.com.br/politica/2026/12/20/seduc-alugou-carros-de-ata-anulada-e-tce-suspendeu-contrato/" target="_blank" rel="noopener noreferrer">Seduc alugou carros de ata anulada e TCE suspendeu contrato</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
