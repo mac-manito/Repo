@@ -1,6 +1,6 @@
 {
   "consultados": 691,
-  "com_manchetes": 361,
+  "com_manchetes": 368,
   "falhas": [
     {
       "veiculo": "+972 Magazine",
@@ -63,10 +63,6 @@
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
-      "veiculo": "AjuNews",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Al Arabiya",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -97,6 +93,10 @@
     {
       "veiculo": "Animal Político",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Aos Fatos",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Apache",
@@ -223,10 +223,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Civio",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "ClickPB",
       "motivo": "feed sem itens recentes"
     },
@@ -280,7 +276,7 @@
     },
     {
       "veiculo": "Dataphyte",
-      "motivo": "feed não encontrado ou fora do ar"
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "De Correspondent",
@@ -543,10 +539,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Intercept Brasil",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Investigate Europe",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -603,10 +595,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Jornal do Dia SE",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Jornal do Tocantins",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -617,10 +605,6 @@
     {
       "veiculo": "KBS",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "KRIK",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Kommersant",
@@ -693,10 +677,6 @@
     {
       "veiculo": "Mainichi Shimbun",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Manual do Usuário",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Mediapart",
@@ -836,10 +816,6 @@
     },
     {
       "veiculo": "Platformer",
-      "motivo": "feed sem itens recentes"
-    },
-    {
-      "veiculo": "Plaza Pública",
       "motivo": "feed sem itens recentes"
     },
     {
@@ -1143,10 +1119,6 @@
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
-      "veiculo": "The Isaan Record",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "The Jakarta Post",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1173,10 +1145,6 @@
     {
       "veiculo": "The National",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "The News Minute",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "The Reporters' Collective",
@@ -1223,12 +1191,16 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "ThisDay",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Times of Israel",
       "motivo": "sem feed (verificado recentemente)"
     },
     {
       "veiculo": "Toronto Star",
-      "motivo": "feed não encontrado ou fora do ar"
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Tortoise Media",
@@ -1323,5 +1295,5 @@
       "motivo": "sem feed (verificado recentemente)"
     }
   ],
-  "gerada_em": "2026-12-28T17:39:26.069640-03:00"
+  "gerada_em": "2026-12-29T14:46:10.632235-03:00"
 }
