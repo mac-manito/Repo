@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 30/12/2026 às 18:13 · Brasília<br>368 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 44 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Big scientific publisher down for five days due to cybersecurity incident Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 28/12/2026 12:13</div>
+<h3>
+<a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/" target="_blank" rel="noopener noreferrer">Big scientific publisher down for five days due to cybersecurity incident</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Equipe de robótica da Universidade Ceuma ganha vagas em torneios internacionais g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 30/12/2026 16:13</div>
+<h3>
+<a href="https://g1.globo.com/ma/maranhao/especial-publicitario/universidade-ceuma/noticia/2026/12/30/equipe-de-robotica-da-universidade-ceuma-ganha-vagas-em-torneios-internacionais.ghtml" target="_blank" rel="noopener noreferrer">Equipe de robótica da Universidade Ceuma ganha vagas em torneios internacionais</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="FT: Cinco gigantes de tecnologia devem investir mais que o restante do S&amp;P 500 Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 30/12/2026 11:20</div>
+<h3>
+<a href="https://valor.globo.com/empresas/noticia/2026/12/30/ft-cinco-gigantes-de-tecnologia-devem-investir-mais-que-o-restante-do-sp-500.ghtml" target="_blank" rel="noopener noreferrer">FT: Cinco gigantes de tecnologia devem investir mais que o restante do S&amp;P 500</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="No panic over US chip ban as it may spur China’s breakthrough: state media South China Morning Post China">
+<div class="source">South China Morning Post</div>
+<div class="meta">China
+ · 30/12/2026 09:00</div>
+<h3>
+<a href="https://www.scmp.com/economy/china-economy/article/3379781/no-panic-over-us-chip-ban-it-may-spur-chinas-breakthrough-state-media" target="_blank" rel="noopener noreferrer">No panic over US chip ban as it may spur China’s breakthrough: state media</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="China eyes AI breakthrough in chip design, but US models remain crucial to progress South China Morning Post China">
+<div class="source">South China Morning Post</div>
+<div class="meta">China
+ · 30/12/2026 06:00</div>
+<h3>
+<a href="https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress" target="_blank" rel="noopener noreferrer">China eyes AI breakthrough in chip design, but US models remain crucial to progress</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 205 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="IA: Os momentos mais impressionantes (e assustadores) da inteligência artificial em 2026 Veja Brasil">
+<div class="source">Veja</div>
+<div class="meta">Brasil
+ · 30/12/2026 17:55</div>
+<h3>
+<a href="https://veja.abril.com.br/tecnologia/ia-os-momentos-mais-impressionantes-e-assustadores-da-inteligencia-artificial-em-2026/" target="_blank" rel="noopener noreferrer">IA: Os momentos mais impressionantes (e assustadores) da inteligência artificial em 2026</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Anthropic retira código de rastreamento escondido no Claude após críticas O Globo Brasil">
+<div class="source">O Globo</div>
+<div class="meta">Brasil
+ · 30/12/2026 17:49</div>
+<h3>
+<a href="https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/30/anthropic-retira-codigo-de-rastreamento-escondido-no-claude-apos-criticas.ghtml" target="_blank" rel="noopener noreferrer">Anthropic retira código de rastreamento escondido no Claude após críticas</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Cursos de IA para 2027: o que aprender primeiro para usar a inteligência artificial no trabalho O Globo Brasil">
+<div class="source">O Globo</div>
+<div class="meta">Brasil
+ · 30/12/2026 16:55</div>
+<h3>
+<a href="https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/30/cursos-de-ia-para-2027-o-que-aprender-primeiro-para-usar-a-inteligencia-artificial-no-trabalho-1.ghtml" target="_blank" rel="noopener noreferrer">Cursos de IA para 2027: o que aprender primeiro para usar a inteligência artificial no trabalho</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="SpaceX utilizou secretamente IA da Anthropic para treinar Grok, diz New York Times Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 30/12/2026 16:26</div>
+<h3>
+<a href="https://valor.globo.com/inovacao/noticia/2026/12/30/spacex-utilizou-secretamente-ia-da-anthropic-para-treinar-grok-diz-new-york-times.ghtml" target="_blank" rel="noopener noreferrer">SpaceX utilizou secretamente IA da Anthropic para treinar Grok, diz New York Times</a>
+</h3>
+
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.portaldoholanda.com.br/tecnologia/spacex-utilizou-secretamente-ia-da-anthropic-para-treinar-grok-diz-new-york-times" target="_blank" rel="noopener noreferrer">Portal do Holanda — SpaceX utilizou secretamente IA da Anthropic para treinar Grok, diz New York Times</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Anthropic отключила инженерам SpaceX и Tesla доступ к Claude — потому что они использовали его для обучения Grok Meduza Rússia">
+<div class="source">Meduza</div>
+<div class="meta">Rússia
+ · 30/12/2026 15:26</div>
+<h3>
+<a href="https://meduza.io/news/2026/12/30/anthropic-otklyuchila-inzheneram-spacex-i-tesla-dostup-k-claude-potomu-chto-oni-ispolzovali-ego-dlya-obucheniya-grok" target="_blank" rel="noopener noreferrer">Anthropic отключила инженерам SpaceX и Tesla доступ к Claude — потому что они использовали его для обучения Grok</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Elon Musk copió en secreto a Anthropic para entrenar a su IA hasta que le pillaron elDiario.es Espanha">
+<div class="source">elDiario.es</div>
+<div class="meta">Espanha
+ · 30/12/2026 14:31</div>
+<h3>
+<a href="https://www.eldiario.es/tecnologia/elon-musk-copio-secreto-anthropic-entrenar-ia-le-pillaron_1_13767203.html" target="_blank" rel="noopener noreferrer">Elon Musk copió en secreto a Anthropic para entrenar a su IA hasta que le pillaron</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Google says hacker stole Gemini 4 AI code in Christmas intrusion PBS EUA">
+<div class="source">PBS</div>
+<div class="meta">EUA
+ · 30/12/2026 11:00</div>
+<h3>
+<a href="https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion" target="_blank" rel="noopener noreferrer">Google says hacker stole Gemini 4 AI code in Christmas intrusion</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 31 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover a strange form of magnetism that exists in just one dimension ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 27/12/2026 22:38</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261223070414.htm" target="_blank" rel="noopener noreferrer">Scientists discover a strange form of magnetism that exists in just one dimension</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Tiny magnetic whirlwinds reveal hidden flaws in quantum devices ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 30/12/2026 12:20</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261229020619.htm" target="_blank" rel="noopener noreferrer">Tiny magnetic whirlwinds reveal hidden flaws in quantum devices</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="La ciencia en 2026: atrapados entre la ‘superinteligencia’ y el ‘Superniño’ elDiario.es Espanha">
+<div class="source">elDiario.es</div>
+<div class="meta">Espanha
+ · 29/12/2026 18:01</div>
+<h3>
+<a href="https://www.eldiario.es/sociedad/ciencia-2026-atrapados-superinteligencia-supernino_129_13761947.html" target="_blank" rel="noopener noreferrer">La ciencia en 2026: atrapados entre la ‘superinteligencia’ y el ‘Superniño’</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Edson Porto faz balanço da Secti Bahia e destaca expansão do Parque Tecnológico, inclusão digital e pesquisa científica Jornal Grande Bahia Brasil">
+<div class="source">Jornal Grande Bahia</div>
+<div class="meta">Brasil
+ · BA
+ · 29/12/2026 17:00</div>
+<h3>
+<a href="https://jornalgrandebahia.com.br/2026/12/edson-porto-balanco-secti-bahia-ciencia-tecnologia-2026/" target="_blank" rel="noopener noreferrer">Edson Porto faz balanço da Secti Bahia e destaca expansão do Parque Tecnológico, inclusão digital e pesquisa científica</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="This Is What a Quantum Guitar Sounds Like Wired EUA">
+<div class="source">Wired</div>
+<div class="meta">EUA
+ · 25/12/2026 07:00</div>
+<h3>
+<a href="https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/" target="_blank" rel="noopener noreferrer">This Is What a Quantum Guitar Sounds Like</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 36 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Reforma tributária: holdings podem preservar redutor do IBS e da CBS na transferência de imóveis Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 30/12/2026 15:41</div>
+<h3>
+<a href="https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/30/reforma-tributaria-holdings-podem-preservar-redutor-do-ibs-e-da-cbs-na-transferencia-de-imoveis-1.ghtml" target="_blank" rel="noopener noreferrer">Reforma tributária: holdings podem preservar redutor do IBS e da CBS na transferência de imóveis</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Substituição tributária do ICMS: entenda como funciona e quando se aplica Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 29/12/2026 14:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/" target="_blank" rel="noopener noreferrer">Substituição tributária do ICMS: entenda como funciona e quando se aplica</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica JOTA Brasil">
+<div class="source">JOTA</div>
+<div class="meta">Brasil
+ · 30/12/2026 06:34</div>
+<h3>
+<a href="https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica" target="_blank" rel="noopener noreferrer">Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RN" data-search="Reforma tributária muda impostos em 2027 e zera cobrança sobre itens da cesta básica Agora RN Brasil">
+<div class="source">Agora RN</div>
+<div class="meta">Brasil
+ · RN
+ · 30/12/2026 15:57</div>
+<h3>
+<a href="https://agorarn.com.br/economia/reforma-tributaria-2027-cesta-basica-cashback/" target="_blank" rel="noopener noreferrer">Reforma tributária muda impostos em 2027 e zera cobrança sobre itens da cesta básica</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Capital mantém reajuste da água, mas adia novos tributos após decisão do STF Campo Grande News Brasil">
+<div class="source">Campo Grande News</div>
+<div class="meta">Brasil
+ · MS
+ · 30/12/2026 15:45</div>
+<h3>
+<a href="https://www.campograndenews.com.br/cidades/capital/capital-mantem-reajuste-da-agua-mas-adia-novos-tributos-apos-decisao-do-stf" target="_blank" rel="noopener noreferrer">Capital mantém reajuste da água, mas adia novos tributos após decisão do STF</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RN" data-search="Prazo para regularizar dívidas de ICMS no RN com desconto em juros e multas termina nesta quarta (30) 98 FM Natal Brasil">
+<div class="source">98 FM Natal</div>
+<div class="meta">Brasil
+ · RN
+ · 30/12/2026 13:00</div>
+<h3>
+<a href="https://98fmnatal.com.br/destaque_mais/prazo-regularizar-dividas-icms-rn-desconto/431781/" target="_blank" rel="noopener noreferrer">Prazo para regularizar dívidas de ICMS no RN com desconto em juros e multas termina nesta quarta (30)</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AL" data-search="Prazo para usar crédito da Nota Fiscal Cidadã no IPVA 2027 termina dia 31 TNH1 Brasil">
+<div class="source">TNH1</div>
+<div class="meta">Brasil
+ · AL
+ · 30/12/2026 12:53</div>
+<h3>
+<a href="https://www.tnh1.com.br/noticia/nid/prazo-para-usar-credito-da-nota-fiscal-cidada-no-ipva-2027-termina-dia-31/" target="_blank" rel="noopener noreferrer">Prazo para usar crédito da Nota Fiscal Cidadã no IPVA 2027 termina dia 31</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://www.alagoas24horas.com.br/1783758/prazo-para-usar-credito-da-nota-fiscal-cidada-no-ipva-2027-termina-dia-31/" target="_blank" rel="noopener noreferrer">Alagoas 24 Horas — Prazo para usar crédito da Nota Fiscal Cidadã no IPVA 2027 termina dia 31</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Nota fiscal: veja o que muda para empresas em 2027 Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 30/12/2026 11:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/" target="_blank" rel="noopener noreferrer">Nota fiscal: veja o que muda para empresas em 2027</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 32 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Prefeitura abre licitação para concessão do Parque dos Ventos por 35 anos g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 30/12/2026 17:45</div>
+<h3>
+<a href="https://g1.globo.com/ba/bahia/noticia/2026/12/30/prefeitura-de-salvador-abre-licitacao-para-concessao-do-parque-dos-ventos-por-35-anos.ghtml" target="_blank" rel="noopener noreferrer">Prefeitura abre licitação para concessão do Parque dos Ventos por 35 anos</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Santander vence licitação e pagará R$ 800 milhões pela folha de pagamentos da Prefeitura do Rio Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 30/12/2026 14:42</div>
+<h3>
+<a href="https://valor.globo.com/financas/noticia/2026/12/30/santander-vence-licitao-e-pagar-r-800-milhes-pela-folha-de-pagamentos-da-prefeitura-do-rio.ghtml" target="_blank" rel="noopener noreferrer">Santander vence licitação e pagará R$ 800 milhões pela folha de pagamentos da Prefeitura do Rio</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="A última aposta do governo Couto: após crise com RioPag, Loterj contrata sem licitação empresa para operação estimada em R$ 1,46 bilhão por ano Tempo Real RJ Brasil">
+<div class="source">Tempo Real RJ</div>
+<div class="meta">Brasil
+ · RJ
+ · 30/12/2026 13:11</div>
+<h3>
+<a href="https://temporealrj.com/crise-riopag-loterj-contrata-sem-licitacao-empresa/" target="_blank" rel="noopener noreferrer">A última aposta do governo Couto: após crise com RioPag, Loterj contrata sem licitação empresa para operação estimada em R$ 1,46 bilhão por ano</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Entrevista histórica: ministro Edson Fachin admite crise no STF, rejeita ‘acordão’ e expõe o dilema ético e moral na Corte de Justiça Jornal Grande Bahia Brasil">
+<div class="source">Jornal Grande Bahia</div>
+<div class="meta">Brasil
+ · BA
+ · 27/12/2026 17:00</div>
+<h3>
+<a href="https://jornalgrandebahia.com.br/2026/12/entrevista-historica-ministro-edson-fachin-admite-crise-no-stf-rejeita-acordao-e-expoe-o-dilema-etico-e-moral-na-corte-de-justica/" target="_blank" rel="noopener noreferrer">Entrevista histórica: ministro Edson Fachin admite crise no STF, rejeita ‘acordão’ e expõe o dilema ético e moral na Corte de Justiça</a>
+</h3>
+
+<span class="badge">Decisão / julgamento</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="GO" data-search="5º dia útil de janeiro: data do pagamento para trabalhadores CLT é divulgada Portal 6 Brasil">
+<div class="source">Portal 6</div>
+<div class="meta">Brasil
+ · GO
+ · 30/12/2026 17:31</div>
+<h3>
+<a href="https://portal6.com.br/2026/12/30/5o-dia-util-de-janeiro-data-do-pagamento-para-trabalhadores-clt-e-divulgada/" target="_blank" rel="noopener noreferrer">5º dia útil de janeiro: data do pagamento para trabalhadores CLT é divulgada</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>

@@ -31,6 +31,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "ACidade ON",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "AF Notícias",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -93,10 +97,6 @@
     {
       "veiculo": "Animal Político",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Aos Fatos",
-      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Apache",
@@ -203,6 +203,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Capital News",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Caracol Noticias",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -249,6 +253,10 @@
     {
       "veiculo": "Corriere della Sera",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Crikey",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "D24am",
@@ -459,10 +467,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Garbage Day",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Gazeta Digital",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -605,6 +609,10 @@
     {
       "veiculo": "KBS",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Kan",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Kommersant",
@@ -779,6 +787,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "OCCRP",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "OhmyNews",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -787,16 +799,12 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Ouestaf News",
+      "veiculo": "OpenAI",
       "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "PB Agora",
       "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
-      "veiculo": "PCIJ",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "PTI (Press Trust of India)",
@@ -915,10 +923,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Repórter Brasil",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Reuters",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1011,10 +1015,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Surgiu",
-      "motivo": "feed sem itens recentes"
-    },
-    {
       "veiculo": "Süddeutsche Zeitung",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1045,6 +1045,10 @@
     {
       "veiculo": "TVNZ",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Tansa",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Tapajós de Fato",
@@ -1191,10 +1195,6 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "ThisDay",
-      "motivo": "feed não encontrado ou fora do ar"
-    },
-    {
       "veiculo": "Times of Israel",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1225,10 +1225,6 @@
     {
       "veiculo": "Viagora",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Voice of America (VOA)",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "WSCom",
@@ -1291,9 +1287,13 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "openDemocracy",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "ČT (Česká televize)",
       "motivo": "sem feed (verificado recentemente)"
     }
   ],
-  "gerada_em": "2026-12-29T14:46:10.632235-03:00"
+  "gerada_em": "2026-12-30T18:13:19.641216-03:00"
 }
