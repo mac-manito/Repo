@@ -1,6 +1,6 @@
 {
   "consultados": 691,
-  "com_manchetes": 368,
+  "com_manchetes": 350,
   "falhas": [
     {
       "veiculo": "+972 Magazine",
@@ -44,7 +44,7 @@
     },
     {
       "veiculo": "ARIJ",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Achei Sudoeste",
@@ -56,7 +56,7 @@
     },
     {
       "veiculo": "Africa Uncensored",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Agência FAPESP",
@@ -65,6 +65,10 @@
     {
       "veiculo": "Agência Mural",
       "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Agência Pública",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Al Arabiya",
@@ -99,6 +103,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Aos Fatos",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Apache",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -112,7 +120,7 @@
     },
     {
       "veiculo": "Armando.info",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Asahi Shimbun",
@@ -133,6 +141,10 @@
     {
       "veiculo": "BFM TV",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "BIRN",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Bahia.ba",
@@ -169,6 +181,10 @@
     {
       "veiculo": "Business Day (África do Sul)",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Byline Times",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "CBC",
@@ -227,6 +243,14 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Civio",
+      "motivo": "feed sem itens recentes"
+    },
+    {
+      "veiculo": "Cleber Barbosa",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "ClickPB",
       "motivo": "feed sem itens recentes"
     },
@@ -259,6 +283,10 @@
       "motivo": "feed sem itens recentes"
     },
     {
+      "veiculo": "Cuestión Pública",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "D24am",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -284,7 +312,7 @@
     },
     {
       "veiculo": "Dataphyte",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "De Correspondent",
@@ -528,7 +556,7 @@
     },
     {
       "veiculo": "IDL-Reporteros",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "ITV",
@@ -611,7 +639,7 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
-      "veiculo": "Kan",
+      "veiculo": "KRIK",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -637,6 +665,10 @@
     {
       "veiculo": "La Presse",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "La Stampa",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "Le Devoir",
@@ -699,6 +731,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Mensagem de Lisboa",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "Michael West Media",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -717,6 +753,10 @@
     {
       "veiculo": "Montanhas Capixabas",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "Monte Roraima FM",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Mossoró Hoje",
@@ -767,6 +807,10 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "O Impacto",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "O Município",
       "motivo": "feed não encontrado ou fora do ar"
     },
@@ -785,10 +829,6 @@
     {
       "veiculo": "O Tempo",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "OCCRP",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "OhmyNews",
@@ -827,6 +867,10 @@
       "motivo": "feed sem itens recentes"
     },
     {
+      "veiculo": "Plaza Pública",
+      "motivo": "feed sem itens recentes"
+    },
+    {
       "veiculo": "Plural Curitiba",
       "motivo": "feed não encontrado ou fora do ar"
     },
@@ -852,6 +896,14 @@
     },
     {
       "veiculo": "Potiguar Notícias",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "Prachatai",
+      "motivo": "feed sem itens recentes"
+    },
+    {
+      "veiculo": "Premium Times",
       "motivo": "feed não encontrado ou fora do ar"
     },
     {
@@ -1011,6 +1063,18 @@
       "motivo": "sem feed (verificado recentemente)"
     },
     {
+      "veiculo": "Slidstvo.info",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "SlowNews",
+      "motivo": "feed sem itens recentes"
+    },
+    {
+      "veiculo": "Sua Cidade",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "Sunday Times (África do Sul)",
       "motivo": "sem feed (verificado recentemente)"
     },
@@ -1045,10 +1109,6 @@
     {
       "veiculo": "TVNZ",
       "motivo": "sem feed (verificado recentemente)"
-    },
-    {
-      "veiculo": "Tansa",
-      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "Tapajós de Fato",
@@ -1100,7 +1160,7 @@
     },
     {
       "veiculo": "The Elephant",
-      "motivo": "feed sem itens recentes"
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "The Fourth Estate",
@@ -1121,6 +1181,10 @@
     {
       "veiculo": "The Indian Express",
       "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
+      "veiculo": "The Isaan Record",
+      "motivo": "feed sem itens recentes"
     },
     {
       "veiculo": "The Jakarta Post",
@@ -1149,6 +1213,10 @@
     {
       "veiculo": "The National",
       "motivo": "sem feed (verificado recentemente)"
+    },
+    {
+      "veiculo": "The News Minute",
+      "motivo": "feed não encontrado ou fora do ar"
     },
     {
       "veiculo": "The Reporters' Collective",
@@ -1291,9 +1359,13 @@
       "motivo": "feed sem itens recentes"
     },
     {
+      "veiculo": "É Assim",
+      "motivo": "feed não encontrado ou fora do ar"
+    },
+    {
       "veiculo": "ČT (Česká televize)",
       "motivo": "sem feed (verificado recentemente)"
     }
   ],
-  "gerada_em": "2026-12-30T18:13:19.641216-03:00"
+  "gerada_em": "2026-12-31T14:44:33.397567-03:00"
 }
