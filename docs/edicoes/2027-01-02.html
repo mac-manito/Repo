@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Seus interesses, em foco. · Capa do Mundo</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#202e29;--muted:#59675f;--line:#cdd3c9;--green:#185d49}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd761c;outline-offset:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);padding:28px 0 16px}
+.masthead{font:700 clamp(30px,5vw,52px)/1.1 Georgia,serif;text-decoration:none;letter-spacing:-2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.meta{font-size:12px;color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;font-size:14px}
+nav a{text-decoration:none}
+.intro{padding:40px 0 24px}
+h1{font:normal clamp(32px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-1px;margin:10px 0 16px}
+h2{font:normal 30px/1.2 Georgia,serif;margin:0}
+h3{font:normal 23px/1.3 Georgia,serif;margin:12px 0}
+.intro p{max-width:760px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:16px;padding:20px;background:#eaf0e8;border:1px solid var(--line);align-items:end}
+label{display:flex;flex-direction:column;font-size:12px;gap:6px;flex:1;min-width:140px}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #9aa89d;background:var(--paper);border-radius:3px}
+button{cursor:pointer}
+.status{font-size:13px;color:var(--muted);min-height:22px}
+.section{margin:36px 0;border-top:2px solid var(--ink);padding-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.section-head a{font-size:13px;white-space:nowrap}
+.description{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.card{padding:24px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.card h3 a{text-decoration:none}
+.badge{display:inline-block;font-size:11px;color:var(--green);border:1px solid #b6c8bc;border-radius:3px;padding:2px 6px;margin:8px 3px 0 0}
+.source{font-size:13px;font-weight:650}
+.card details{font-size:12px;margin-top:12px}
+.card details li{margin-top:8px}
+summary{cursor:pointer}
+.notice{padding:14px 18px;background:#eee5d3;border-left:3px solid #a77624;font-size:14px}
+.empty{color:var(--muted);padding:20px 0}
+.coverage{margin-top:28px;font-size:14px}
+.coverage ul{columns:2;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:50px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top{align-items:start;flex-direction:column}
+.wrap{padding:0 20px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}
+.section-head{align-items:start;flex-direction:column;gap:8px}
+.coverage ul{columns:1}
+h3{font-size:24px}
+.intro{padding-top:28px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="top">
+<a class="masthead" href="../index.html">Capa do Mundo<span style="color:var(--green)">.</span>
+</a>
+<div class="meta">Atualizado em 02/01/2027 às 13:48 · Brasília<br>303 de 691 fontes com notícias</div>
+</div>
+<nav aria-label="Navegação principal">
+<a href="../index.html">Capa temática</a>
+<a href="../editorias/tecnologia.html">Tecnologia</a>
+<a href="../editorias/ia.html">Inteligência artificial</a>
+<a href="../editorias/ciencia.html">Ciência</a>
+<a href="../editorias/tributaria.html">Tributária</a>
+<a href="../editorias/juridico.html">Jurídico</a>
+<a href="../gerais.html">Notícias gerais</a>
+<a href="../edicoes/index.html">Arquivo</a>
+</nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Informação para acompanhar o que importa</div>
+<h1>Seus interesses, em foco.</h1>
+<p>Tecnologia, inteligência artificial, ciência, tributação e direito. Uma seleção por assunto, com diferentes fontes e acesso direto à publicação original.</p>
+</div>
+
+
+<form class="filters" id="filters" role="search">
+<label>Buscar nesta página<input id="search" type="search" placeholder="Assunto ou fonte">
+</label>
+<label>Origem da fonte<select id="origin">
+<option value="">Todas</option>
+<option value="brasil">Brasil</option>
+<option value="mundo">Resto do mundo</option>
+</select>
+</label>
+<label>Estado da fonte<select id="uf">
+<option value="">Todos / nacionais</option>
+<option value="AC">AC</option>
+<option value="AL">AL</option>
+<option value="AM">AM</option>
+<option value="AP">AP</option>
+<option value="BA">BA</option>
+<option value="CE">CE</option>
+<option value="DF">DF</option>
+<option value="ES">ES</option>
+<option value="GO">GO</option>
+<option value="MA">MA</option>
+<option value="MG">MG</option>
+<option value="MS">MS</option>
+<option value="MT">MT</option>
+<option value="PA">PA</option>
+<option value="PB">PB</option>
+<option value="PE">PE</option>
+<option value="PI">PI</option>
+<option value="PR">PR</option>
+<option value="RJ">RJ</option>
+<option value="RN">RN</option>
+<option value="RO">RO</option>
+<option value="RR">RR</option>
+<option value="RS">RS</option>
+<option value="SC">SC</option>
+<option value="SE">SE</option>
+<option value="SP">SP</option>
+<option value="TO">TO</option>
+</select>
+</label>
+<button type="reset">Limpar filtros</button>
+</form>
+<p class="status" id="status" aria-live="polite">
+</p>
+<p class="empty" id="no-results" hidden>Nenhuma notícia corresponde aos filtros nesta página. Consulte também a página da editoria para ver mais notícias.</p>
+
+
+
+<section class="section" id="tecnologia">
+<div class="section-head">
+<h2>Tecnologia</h2>
+<a href="../editorias/tecnologia.html">Ver editoria · 42 notícias →</a>
+</div>
+<p class="description">Ferramentas, automação e segurança digital. · Publicações dos últimos 3 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 31/12/2026 12:31</div>
+<h3>
+<a href="https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/" target="_blank" rel="noopener noreferrer">Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="US restricts China’s access to AI chips following Nvidia scandal Rappler Filipinas">
+<div class="source">Rappler</div>
+<div class="meta">Filipinas
+ · 02/01/2027 04:19</div>
+<h3>
+<a href="https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/" target="_blank" rel="noopener noreferrer">US restricts China’s access to AI chips following Nvidia scandal</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 01/01/2027 06:00</div>
+<h3>
+<a href="https://valor.globo.com/inovacao/noticia/2027/01/01/calendario-da-inovacao-2027-veja-quais-sao-os-principais-eventos-de-tecnologia-e-negocios-deste-ano.ghtml" target="_blank" rel="noopener noreferrer">Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="AM" data-search="Prefeitura proíbe corrida por aplicativo de Rio Preto da Eva para Manaus e barra grupos de mensagens Amazonas Notícias Brasil">
+<div class="source">Amazonas Notícias</div>
+<div class="meta">Brasil
+ · AM
+ · 02/01/2027 13:10</div>
+<h3>
+<a href="https://amazonasnoticias.com.br/prefeitura-proibe-corrida-por-aplicativo-de-rio-preto-da-eva-para-manaus-e-barra-grupos-de-mensagens/" target="_blank" rel="noopener noreferrer">Prefeitura proíbe corrida por aplicativo de Rio Preto da Eva para Manaus e barra grupos de mensagens</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="SC" data-search="Tecnologia de banheiros autolimpantes chega a pontos estratégicos de Florianópolis ND Mais Brasil">
+<div class="source">ND Mais</div>
+<div class="meta">Brasil
+ · SC
+ · 02/01/2027 12:30</div>
+<h3>
+<a href="https://ndmais.com.br/video/tecnologia-de-banheiros-autolimpantes-chega-a-pontos-estrategicos-de-florianopolis/" target="_blank" rel="noopener noreferrer">Tecnologia de banheiros autolimpantes chega a pontos estratégicos de Florianópolis</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ia">
+<div class="section-head">
+<h2>Inteligência artificial</h2>
+<a href="../editorias/ia.html">Ver editoria · 131 notícias →</a>
+</div>
+<p class="description">Aplicações, pesquisas e novos modelos. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Anthropic pede desculpas por compartilhar dados de conversas e localização de usuários do Claude Valor Econômico Brasil">
+<div class="source">Valor Econômico</div>
+<div class="meta">Brasil
+ · 02/01/2027 10:51</div>
+<h3>
+<a href="https://valor.globo.com/empresas/noticia/2027/01/02/anthropic-pede-desculpas-por-compartilhar-dados-de-conversas-e-localizao-de-usurios-do-claude.ghtml" target="_blank" rel="noopener noreferrer">Anthropic pede desculpas por compartilhar dados de conversas e localização de usuários do Claude</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate South China Morning Post China">
+<div class="source">South China Morning Post</div>
+<div class="meta">China
+ · 02/01/2027 03:00</div>
+<h3>
+<a href="https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate" target="_blank" rel="noopener noreferrer">China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India? MediaNama Índia">
+<div class="source">MediaNama</div>
+<div class="meta">Índia
+ · 31/12/2026 06:05</div>
+<h3>
+<a href="https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users/" target="_blank" rel="noopener noreferrer">Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India?</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Grok teria sido treinado indevidamente com IA da Anthropic Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 31/12/2026 02:58</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/" target="_blank" rel="noopener noreferrer">Grok teria sido treinado indevidamente com IA da Anthropic</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Anthropic admite que Claude também coletava dados de celulares Tecnoblog Brasil">
+<div class="source">Tecnoblog</div>
+<div class="meta">Brasil
+ · 30/12/2026 09:16</div>
+<h3>
+<a href="https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/" target="_blank" rel="noopener noreferrer">Anthropic admite que Claude também coletava dados de celulares</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Claude users are canceling in fury over Anthropic&#39;s hidden tracking tool Axios EUA">
+<div class="source">Axios</div>
+<div class="meta">EUA
+ · 29/12/2026 23:28</div>
+<h3>
+<a href="https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool" target="_blank" rel="noopener noreferrer">Claude users are canceling in fury over Anthropic&#39;s hidden tracking tool</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RJ" data-search="Sem prestar concurso, inteligência artificial já dá expediente no serviço público do Rio; PM contrata FGV, por R$ 1,5 milhão, para dar aulas sobre IA a oficiais e praças Tempo Real RJ Brasil">
+<div class="source">Tempo Real RJ</div>
+<div class="meta">Brasil
+ · RJ
+ · 02/01/2027 09:00</div>
+<h3>
+<a href="https://temporealrj.com/inteligencia-artificial-no-servico-publico-rj/" target="_blank" rel="noopener noreferrer">Sem prestar concurso, inteligência artificial já dá expediente no serviço público do Rio; PM contrata FGV, por R$ 1,5 milhão, para dar aulas sobre IA a oficiais e praças</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="ciencia">
+<div class="section-head">
+<h2>Ciência</h2>
+<a href="../editorias/ciencia.html">Ver editoria · 35 notícias →</a>
+</div>
+<p class="description">Descobertas, pesquisas e inovação. · Publicações dos últimos 7 dias.</p>
+<div class="grid">
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists discover a strange form of magnetism that exists in just one dimension ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 27/12/2026 22:38</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261223070414.htm" target="_blank" rel="noopener noreferrer">Scientists discover a strange form of magnetism that exists in just one dimension</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Scientists finally found the ocean’s missing plastic, and it’s worse than we thought ScienceDaily EUA">
+<div class="source">ScienceDaily</div>
+<div class="meta">EUA
+ · 02/01/2027 12:37</div>
+<h3>
+<a href="https://www.sciencedaily.com/releases/2026/12/261221234548.htm" target="_blank" rel="noopener noreferrer">Scientists finally found the ocean’s missing plastic, and it’s worse than we thought</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="Exotic quantum vortexes can be modeled with soap bubbles Ars Technica EUA">
+<div class="source">Ars Technica</div>
+<div class="meta">EUA
+ · 01/01/2027 16:01</div>
+<h3>
+<a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" target="_blank" rel="noopener noreferrer">Exotic quantum vortexes can be modeled with soap bubbles</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="mundo" data-uf="" data-search="La ciencia en 2026: atrapados entre la ‘superinteligencia’ y el ‘Superniño’ elDiarioAR Argentina">
+<div class="source">elDiarioAR</div>
+<div class="meta">Argentina
+ · 31/12/2026 06:50</div>
+<h3>
+<a href="https://www.eldiarioar.com/sociedad/ciencia-2026-atrapados-superinteligencia-supernino_129_13767555.html" target="_blank" rel="noopener noreferrer">La ciencia en 2026: atrapados entre la ‘superinteligencia’ y el ‘Superniño’</a>
+</h3>
+
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Edson Porto faz balanço da Secti Bahia e destaca expansão do Parque Tecnológico, inclusão digital e pesquisa científica Jornal Grande Bahia Brasil">
+<div class="source">Jornal Grande Bahia</div>
+<div class="meta">Brasil
+ · BA
+ · 29/12/2026 17:00</div>
+<h3>
+<a href="https://jornalgrandebahia.com.br/2026/12/edson-porto-balanco-secti-bahia-ciencia-tecnologia-2026/" target="_blank" rel="noopener noreferrer">Edson Porto faz balanço da Secti Bahia e destaca expansão do Parque Tecnológico, inclusão digital e pesquisa científica</a>
+</h3>
+
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="tributaria">
+<div class="section-head">
+<h2>Tributária e reforma tributária</h2>
+<a href="../editorias/tributaria.html">Ver editoria · 31 notícias →</a>
+</div>
+<p class="description">IBS/CBS, obrigações, regulamentação e decisões fiscais. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="SC" data-search="Criciúma não vai cobrar ISS sobre IBS e CBS durante transição da Reforma Tributária OCP News Brasil">
+<div class="source">OCP News</div>
+<div class="meta">Brasil
+ · SC
+ · 01/01/2027 11:12</div>
+<h3>
+<a href="https://ocp.news/economia/criciuma-nao-vai-cobrar-iss-sobre-ibs-e-cbs-durante-transicao-da-reforma-tributaria" target="_blank" rel="noopener noreferrer">Criciúma não vai cobrar ISS sobre IBS e CBS durante transição da Reforma Tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="BA" data-search="Condomínio vai ter que emitir nota fiscal? Veja o que muda com a reforma tributária A Tarde Brasil">
+<div class="source">A Tarde</div>
+<div class="meta">Brasil
+ · BA
+ · 02/01/2027 07:37</div>
+<h3>
+<a href="https://atarde.com.br/imobiliario/condominio-vai-ter-que-emitir-nota-fiscal-veja-o-que-muda-com-a-reforma-tributaria-1414638" target="_blank" rel="noopener noreferrer">Condomínio vai ter que emitir nota fiscal? Veja o que muda com a reforma tributária</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="RN" data-search="Reforma tributária: 77% das micro e pequenas empresas mantêm opção pelo Simples Nacional 98 FM Natal Brasil">
+<div class="source">98 FM Natal</div>
+<div class="meta">Brasil
+ · RN
+ · 01/01/2027 19:22</div>
+<h3>
+<a href="https://98fmnatal.com.br/destaque_mais/reforma-tributaria-77-por-cento-pequenas-empresas-simples-nacional/432527/" target="_blank" rel="noopener noreferrer">Reforma tributária: 77% das micro e pequenas empresas mantêm opção pelo Simples Nacional</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Substituição tributária do ICMS: entenda como funciona e quando se aplica Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 29/12/2026 14:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/" target="_blank" rel="noopener noreferrer">Substituição tributária do ICMS: entenda como funciona e quando se aplica</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica JOTA Brasil">
+<div class="source">JOTA</div>
+<div class="meta">Brasil
+ · 02/01/2027 07:29</div>
+<h3>
+<a href="https://www.jota.info/tributos/carf-mantem-tributacao-de-bonus-por-desempenho-de-membros-da-orquestra-sinfonica" target="_blank" rel="noopener noreferrer">Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 02/01/2027 11:37</div>
+<h3>
+<a href="https://g1.globo.com/economia/noticia/2027/01/02/reforma-tributaria-veja-as-regras-para-nano-microempreendedores-empresas-do-simples-e-saiba-quem-precisa-de-cnpj-tecnico.ghtml" target="_blank" rel="noopener noreferrer">Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Planejamento tributário 2027: como preparar a empresa Portal Contábeis Brasil">
+<div class="source">Portal Contábeis</div>
+<div class="meta">Brasil
+ · 02/01/2027 11:00</div>
+<h3>
+<a href="https://www.contabeis.com.br/noticias/81564/planejamento-tributario-2027-como-preparar-a-empresa/" target="_blank" rel="noopener noreferrer">Planejamento tributário 2027: como preparar a empresa</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MS" data-search="Comércio de MS pode deixar de pagar complemento do ICMS O Estado Online Brasil">
+<div class="source">O Estado Online</div>
+<div class="meta">Brasil
+ · MS
+ · 01/01/2027 18:00</div>
+<h3>
+<a href="https://oestadoonline.com.br/economia/comercio-de-ms-pode-deixar-de-pagar-complemento-do-icms/" target="_blank" rel="noopener noreferrer">Comércio de MS pode deixar de pagar complemento do ICMS</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+<section class="section" id="juridico">
+<div class="section-head">
+<h2>Jurídico</h2>
+<a href="../editorias/juridico.html">Ver editoria · 31 notícias →</a>
+</div>
+<p class="description">Empresas, contratos, trabalho e jurisprudência. · Publicações dos últimos 14 dias.</p>
+<p class="meta">Os rótulos são estimados pelo título; não confirmam vigência, efeito vinculante ou aplicação ao seu caso. Confira o documento original.</p>
+<div class="grid">
+
+<article class="card" data-origin="brasil" data-uf="" data-search="Ídolo eterno e contrato vitalício: entenda o que o Santos fará pela família de Diógenes g1 Brasil">
+<div class="source">g1</div>
+<div class="meta">Brasil
+ · 02/01/2027 13:17</div>
+<h3>
+<a href="https://g1.globo.com/sp/santos-regiao/noticia/2027/01/02/idolo-eterno-e-contrato-vitalicio-entenda-o-que-o-santos-fara-pela-familia-de-diogenes.ghtml" target="_blank" rel="noopener noreferrer">Ídolo eterno e contrato vitalício: entenda o que o Santos fará pela família de Diógenes</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="DF" data-search="Philippe Coutinho renova contrato com o Santos e vai disputar Libertadores Metrópoles Brasil">
+<div class="source">Metrópoles</div>
+<div class="meta">Brasil
+ · DF
+ · 02/01/2027 13:41</div>
+<h3>
+<a href="https://www.metropoles.com/esportes/philippe-coutinho-renova-contrato-com-o-santos-e-disputara-libertadores" target="_blank" rel="noopener noreferrer">Philippe Coutinho renova contrato com o Santos e vai disputar Libertadores</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="PA" data-search="Santos confirma a renovação de contrato com o meia Philippe Coutinho O Liberal Brasil">
+<div class="source">O Liberal</div>
+<div class="meta">Brasil
+ · PA
+ · 02/01/2027 13:21</div>
+<h3>
+<a href="https://www.oliberal.com/esportes/santos-confirma-a-renovacao-de-contrato-com-o-meia-philippe-coutinho-1.1209150" target="_blank" rel="noopener noreferrer">Santos confirma a renovação de contrato com o meia Philippe Coutinho</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+<details>
+<summary>Também publicado por 1 fonte(s)</summary>
+<ul>
+<li>
+<a href="https://tribunadepetropolis.com.br/noticias/santos-confirma-a-renovacao-de-contrato-com-o-meia-philippe-coutinho/" target="_blank" rel="noopener noreferrer">Tribuna de Petrópolis — Santos confirma a renovação de contrato com o meia Philippe Coutinho</a>
+</li>
+</ul>
+</details>
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="GO" data-search="Goiás não consegue renovar contrato e volante se despede destacando carinho pelo clube Diário de Goiás Brasil">
+<div class="source">Diário de Goiás</div>
+<div class="meta">Brasil
+ · GO
+ · 02/01/2027 12:48</div>
+<h3>
+<a href="https://diariodegoias.com.br/goias-nao-consegue-renovar-contrato-e-volante-se-despede-destacando-carinho-pelo-clube/561323/" target="_blank" rel="noopener noreferrer">Goiás não consegue renovar contrato e volante se despede destacando carinho pelo clube</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+
+<article class="card" data-origin="brasil" data-uf="MT" data-search="Santos confirma pagamento integral do contrato de goleiro falecido à família até 2028 Só Notícias Brasil">
+<div class="source">Só Notícias</div>
+<div class="meta">Brasil
+ · MT
+ · 02/01/2027 12:21</div>
+<h3>
+<a href="https://www.sonoticias.com.br/esportes/santos-confirma-pagamento-integral-do-contrato-de-goleiro-falecido-a-familia-ate-2028/" target="_blank" rel="noopener noreferrer">Santos confirma pagamento integral do contrato de goleiro falecido à família até 2028</a>
+</h3>
+
+<span class="badge">Notícia / análise</span>
+
+</article>
+
+</div>
+
+</section>
+
+</main>
+<footer>Seleção automática por regras de assunto, relevância e data. Até dois destaques por fonte em cada editoria. Os filtros consideram a origem da fonte principal, não o local do acontecimento. Títulos no idioma original; nenhuma tradução ou resumo gerado por IA. A disponibilidade depende dos feeds públicos.<br>
+<a href="https://github.com/mac-manito/Repo">Código e metodologia</a> · Links externos abrem a publicação original.</footer>
+</div>
+<script>
+(()=>{const form=document.querySelector('#filters');if(!form)return;const search=document.querySelector('#search'),origin=document.querySelector('#origin'),uf=document.querySelector('#uf'),cards=[...document.querySelectorAll('.card')];const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const terms=cards.map(c=>norm(c.dataset.search));function filter(){if(origin.value==='mundo')uf.value='';uf.disabled=origin.value==='mundo';const query=norm(search.value).trim();let count=0;cards.forEach((card,i)=>{const match=(!origin.value||card.dataset.origin===origin.value)&&(!uf.value||card.dataset.uf===uf.value)&&terms[i].includes(query);card.hidden=!match;if(match)count++});document.querySelector('#status').textContent=count+' de '+cards.length+' notícias exibidas nesta página';document.querySelector('#no-results').hidden=count>0}form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('reset',()=>setTimeout(filter,0));filter()})();
+</script>
+</body>
+</html>
